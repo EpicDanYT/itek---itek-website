@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-paper text-ink font-body antialiased; }
+  ::selection { background: #FBAD18; color: #1B1B1B; }
+  :focus-visible { outline: 3px solid #FBAD18; outline-offset: 3px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+}
+
+@layer components {
+  .display { @apply font-display uppercase leading-[0.9] tracking-[0.01em]; }
+  .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-[15px] transition-colors; }
+  .btn-yolk { @apply btn bg-yolk text-ink hover:bg-[#f7a300]; }
+  .btn-green { @apply btn bg-green text-white hover:bg-green-deep; }
+  .btn-outline-white { @apply btn border-2 border-white/80 text-white hover:bg-white hover:text-green-deep; }
+  .btn-outline-green { @apply btn border-2 border-green text-green hover:bg-green hover:text-white; }
+  .lead { @apply text-lg leading-relaxed text-ink/80 sm:text-xl; }
+}
+
+/* dotted leader between item name and price on the menu */
+.leader { @apply flex-1 mx-3 border-b-2 border-dotted border-ink/25 translate-y-[-0.35em]; }
