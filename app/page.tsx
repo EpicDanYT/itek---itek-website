@@ -46,7 +46,7 @@ export default function Home() {
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {signatures.map((sig) => {
             const photo = {
-              "Roasted Duck": food.teochewDuckWhole,
+              "Roasted Duck": food.hero,
               "Roasted Duck Curry": food.curryDuckBowl,
               "Signature Curry Chee Cheong Fun": food.curryCcf,
               "Nasi Lemak Itik Gulai Lemak Cili Api": food.gulaiItikRice,
@@ -85,17 +85,17 @@ export default function Home() {
               </div>
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-              <Image src={food.teochewDuckSliced} alt="Teochew braised duck" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+              <Image src={food.curryDuckBowl} alt="Roasted duck curry" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                <p className="text-xl font-bold">Teochew Braised Duck</p>
-                <p className="text-white/80">from RM24</p>
+                <p className="text-xl font-bold">Roasted Duck Curry</p>
+                <p className="text-white/80">from RM28</p>
               </div>
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-              <Image src={food.valueSetC} alt="Single Value Set C" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+              <Image src={food.curryCcf} alt="Signature Curry Chee Cheong Fun" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                <p className="text-xl font-bold">Single Value Set C</p>
-                <p className="text-white/80">RM24.80</p>
+                <p className="text-xl font-bold">Signature Curry Chee Cheong Fun</p>
+                <p className="text-white/80">RM18.80</p>
               </div>
             </div>
           </div>
@@ -110,7 +110,7 @@ export default function Home() {
       <section className="overflow-x-clip bg-yolk">
         <div className="container-x relative grid gap-10 py-20 md:grid-cols-2 md:items-center">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-            <Image src={food.teochewDuckWhole} alt="Roast duck at Itek Itek" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+            <Image src={food.gulaiItikRice} alt="Nasi Lemak Itik Gulai Lemak Cili Api" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
           </div>
           <div className="relative pb-16 sm:pb-0">
             <Image
