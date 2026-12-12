@@ -81,6 +81,7 @@ export const reviews = [
 export const press = [
   {
     outlet: "Vulcan Post",
+    photo: "/food/press-gulai-duck.jpg",
     title: "In the spirit of muhibbah, she started a halal roast duck restaurant to cater to all M'sians",
     url: "https://vulcanpost.com/831232/itek-itik-malaysia-halal-roast-duck-restaurant-petaling-jaya/",
   },

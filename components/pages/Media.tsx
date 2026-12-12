@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Videos from "@/components/Videos";
 import Reviews from "@/components/Reviews";
 import { press, videos, promos } from "@/content/site";
@@ -9,13 +10,18 @@ export default function Media({ lang }: { lang: Lang }) {
     <>
       <section className="container-x py-16">
         <h1 className="display text-5xl text-green sm:text-6xl">{t.title}</h1>
-        <ul className="mt-10 grid max-w-3xl gap-6">
+        <ul className="mt-10 grid gap-8">
           {press.map((item, i) => (
-            <li key={item.url} className="rounded-3xl border-2 border-green/15 bg-white p-6 sm:p-8">
-              <p className="text-sm font-semibold text-ink/60">{item.outlet} · {t.press[i].date}</p>
-              <h2 lang="en" className="mt-2 text-2xl font-bold text-green">{item.title}</h2>
-              <p className="mt-3 text-ink/75">{t.press[i].summary}</p>
-              <a href={item.url} target="_blank" rel="noopener noreferrer" className="btn-outline-green mt-6">{t.read}</a>
+            <li key={item.url} className="grid overflow-hidden rounded-3xl border-2 border-green/15 bg-white md:grid-cols-2">
+              <div className="relative aspect-[3/2] md:aspect-auto md:min-h-[360px]">
+                <Image src={item.photo} alt="" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+              </div>
+              <div className="flex flex-col items-start justify-center p-6 sm:p-10">
+                <p className="rounded-full bg-yolk px-3 py-1 text-sm font-bold text-ink">{item.outlet} · {t.press[i].date}</p>
+                <h2 lang="en" className="mt-4 text-2xl font-bold leading-snug text-green sm:text-3xl">{item.title}</h2>
+                <p className="mt-4 leading-relaxed text-ink/75">{t.press[i].summary}</p>
+                <a href={item.url} target="_blank" rel="noopener noreferrer" className="btn-green mt-6">{t.read}</a>
+              </div>
             </li>
           ))}
         </ul>

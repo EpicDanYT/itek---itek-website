@@ -13,7 +13,7 @@ const en = {
   meta: {
     title: "Halal Roast Duck at KL Gateway Mall",
     description: "Itek Itek serves halal-certified roast duck at KL Gateway Mall, Kuala Lumpur. You can order our signature dishes online.",
-    media: "Read press coverage of Itek Itek and watch food reviewers try our roast duck.",
+    media: "Read how a family recipe led to Itek Itek's halal roast duck, then watch food reviewers try it and see what our guests say.",
     contact: "Message Itek Itek on WhatsApp, call us or visit us at KL Gateway Mall, Kuala Lumpur.",
     order: "You can order Itek Itek roast duck dishes online. We offer delivery and pick-up.",
   },
@@ -49,7 +49,7 @@ const en = {
     videoLabels: ["A family meal at Itek Itek", "Jomkita tries Itek Itek", "A tasting at KL Gateway Mall", "A visit and Wednesday offer"],
     promos: "Our videos",
     promoLabels: ["Itek Itek duck mascots, part 1", "Itek Itek duck mascots, part 2"],
-    press: [{ date: "June 2023", summary: "Claudia Khaw profiles founder Mandy Tong, who adapted her mother's market-stall roast duck recipe so that Malaysians of all backgrounds could eat together. The article covers our earlier restaurant in Damansara Jaya." }],
+    press: [{ date: "June 2023", summary: "Malay friends told founder Mandy Tong how hard they found it to get halal roast duck, so she turned to her mother's recipe from a Pudu market stall. Claudia Khaw tells the story of our earlier Damansara Jaya restaurant and its aim of bringing all Malaysians to one table." }],
   },
   contact: {
     title: "Contact us",
@@ -78,7 +78,7 @@ const ms: Dict = {
   meta: {
     title: "Itik Panggang Halal di KL Gateway Mall",
     description: "Itek Itek menghidangkan itik panggang yang disahkan halal di KL Gateway Mall, Kuala Lumpur. Anda boleh memesan hidangan istimewa kami secara dalam talian.",
-    media: "Baca liputan media tentang Itek Itek dan tonton pengulas makanan mencuba itik panggang kami.",
+    media: "Baca bagaimana resipi keluarga membawa kepada itik panggang halal Itek Itek, tonton pengulas makanan mencubanya dan lihat kata pelanggan kami.",
     contact: "Hantar mesej kepada Itek Itek di WhatsApp, hubungi kami atau kunjungi kami di KL Gateway Mall, Kuala Lumpur.",
     order: "Anda boleh memesan hidangan itik panggang Itek Itek secara dalam talian. Kami menawarkan penghantaran dan ambil sendiri.",
   },
@@ -114,7 +114,7 @@ const ms: Dict = {
     videoLabels: ["Santapan keluarga di Itek Itek", "Jomkita mencuba Itek Itek", "Sesi mencuba di KL Gateway Mall", "Lawatan dan promosi hari Rabu"],
     promos: "Video kami",
     promoLabels: ["Maskot itik Itek Itek, bahagian 1", "Maskot itik Itek Itek, bahagian 2"],
-    press: [{ date: "Jun 2023", summary: "Claudia Khaw menulis tentang pengasas Mandy Tong, yang menyesuaikan resipi itik panggang gerai ibunya supaya rakyat Malaysia daripada semua latar belakang dapat makan bersama. Artikel ini mengenai restoran terdahulu kami di Damansara Jaya." }],
+    press: [{ date: "Jun 2023", summary: "Rakan-rakan Melayu memberitahu pengasas Mandy Tong betapa sukarnya mencari itik panggang halal, lalu beliau menggunakan resipi ibunya dari gerai di Pasar Pudu. Claudia Khaw menceritakan kisah restoran terdahulu kami di Damansara Jaya dan hasratnya menyatukan semua rakyat Malaysia di satu meja." }],
   },
   contact: {
     title: "Hubungi kami",
@@ -141,7 +141,7 @@ const zh: Dict = {
   meta: {
     title: "KL Gateway Mall 清真烧鸭",
     description: "Itek Itek 在吉隆坡 KL Gateway Mall 供应清真认证烧鸭。您可以在线订购我们的招牌菜。",
-    media: "阅读有关 Itek Itek 的媒体报道，观看美食评论者品尝我们的烧鸭。",
+    media: "了解家传配方如何成就 Itek Itek 清真烧鸭，观看美食评论者试吃，并查看顾客评价。",
     contact: "通过 WhatsApp 联系 Itek Itek、致电我们，或亲临吉隆坡 KL Gateway Mall。",
     order: "您可以在线订购 Itek Itek 烧鸭菜肴，我们提供外送和自取服务。",
   },
@@ -177,7 +177,7 @@ const zh: Dict = {
     videoLabels: ["一家人在 Itek Itek 用餐", "Jomkita 试吃 Itek Itek", "KL Gateway Mall 试吃", "到访与星期三优惠"],
     promos: "品牌视频",
     promoLabels: ["Itek Itek 鸭子吉祥物（一）", "Itek Itek 鸭子吉祥物（二）"],
-    press: [{ date: "2023年6月", summary: "Claudia Khaw 专访创办人 Mandy Tong。她改良了母亲巴刹摊位的烧鸭配方，让各族马来西亚人都能同桌共享。文中介绍的是我们早前位于 Damansara Jaya 的餐厅。" }],
+    press: [{ date: "2023年6月", summary: "马来朋友告诉创办人 Mandy Tong，清真烧鸭很难找到，于是她沿用母亲在半山芭（Pudu）巴刹摊位的配方。Claudia Khaw 讲述了我们早前在 Damansara Jaya 的餐厅，以及让各族马来西亚人同桌用餐的心愿。" }],
   },
   contact: {
     title: "联系我们",
