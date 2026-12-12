@@ -45,12 +45,14 @@ export const site = {
 
 export const halalNumber = "MS 1500 2 083-10/2026";
 
+export const menuPdf = "/menu/itek-itek-menu.pdf";
+
 // Dish photos, in the same order as `dishes` in content/i18n.ts.
 export const signaturePhotos = [
   "/food/roasted-duck-platter.jpg",
   "/food/curry-roast-duck.jpg",
   "/food/curry-ccf.jpg",
-  "/food/nasi-lemak-gulai-duck.jpg",
+  "/food/nasi-lemak-green.jpg",
 ];
 
 // Food reviewers. Labels are in content/i18n.ts, in the same order.

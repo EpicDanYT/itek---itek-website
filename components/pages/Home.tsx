@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { site, signaturePhotos, googleRating } from "@/content/site";
+import { site, signaturePhotos, googleRating, menuPdf } from "@/content/site";
 import { dict, href, type Lang } from "@/content/i18n";
 import Hours from "@/components/Hours";
 import HalalBadge from "@/components/HalalBadge";
@@ -41,7 +41,10 @@ export default function Home({ lang }: { lang: Lang }) {
             </li>
           ))}
         </ul>
-        <a href={order} className="btn-green mt-10">{t.nav.order}</a>
+        <div className="mt-10 flex flex-wrap gap-3">
+          <a href={order} className="btn-green">{t.nav.order}</a>
+          <a href={menuPdf} target="_blank" rel="noopener" className="btn-outline-green">{t.fullMenu}</a>
+        </div>
       </section>
 
       <section id="story" className="scroll-mt-24 bg-green py-20 text-white lg:scroll-mt-16">

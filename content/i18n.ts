@@ -18,7 +18,7 @@ const en = {
     order: "You can order Itek Itek roast duck dishes online. We offer delivery and pick-up.",
   },
   skip: "Skip to content",
-  nav: { story: "Our story", signatures: "Signatures", media: "Media", contact: "Contact us", order: "Order online", language: "Language" },
+  nav: { story: "Our story", signatures: "Signatures", menu: "Menu", media: "Media", contact: "Contact us", order: "Order online", language: "Language" },
   hero: {
     title: "Halal roast duck for everyone",
     body: "We roast our duck fresh throughout the day using a recipe more than 30 years old. Each serving brings you crisp skin and succulent meat.",
@@ -27,6 +27,7 @@ const en = {
   },
   signatures: "Our signatures",
   popular: "Most popular",
+  fullMenu: "View full menu (PDF)",
   dishes: [
     { name: "Roasted Duck", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
     { name: "Roasted Duck Curry", desc: "We prepare our own Malaysian-style curry sauce for this roast duck. A measure of lime gives it a fragrant, refreshing finish." },
@@ -83,7 +84,7 @@ const ms: Dict = {
     order: "Anda boleh memesan hidangan itik panggang Itek Itek secara dalam talian. Kami menawarkan penghantaran dan ambil sendiri.",
   },
   skip: "Langkau ke kandungan",
-  nav: { story: "Kisah kami", signatures: "Menu istimewa", media: "Media", contact: "Hubungi kami", order: "Pesan online", language: "Bahasa" },
+  nav: { story: "Kisah kami", signatures: "Istimewa", menu: "Menu", media: "Media", contact: "Hubungi kami", order: "Pesan online", language: "Bahasa" },
   hero: {
     title: "Itik panggang halal untuk semua",
     body: "Kami memanggang itik segar sepanjang hari menggunakan resipi yang berusia lebih 30 tahun. Setiap hidangan memberikan anda kulit yang rangup dan isi yang berjus.",
@@ -92,6 +93,7 @@ const ms: Dict = {
   },
   signatures: "Hidangan istimewa",
   popular: "Paling popular",
+  fullMenu: "Lihat menu penuh (PDF, Bahasa Inggeris)",
   dishes: [
     { name: "Itik Panggang", desc: "Kami memerap hidangan klasik Cina ini semalaman dan memanggangnya sehingga kulitnya rangup. Ia kekal sebagai tunjang dapur kami." },
     { name: "Kari Itik Panggang", desc: "Kami memasak sendiri kuah kari gaya Malaysia untuk itik panggang ini. Sedikit limau nipis memberikan rasa yang wangi dan menyegarkan." },
@@ -146,7 +148,7 @@ const zh: Dict = {
     order: "您可以在线订购 Itek Itek 烧鸭菜肴，我们提供外送和自取服务。",
   },
   skip: "跳到正文",
-  nav: { story: "品牌故事", signatures: "招牌菜", media: "媒体报道", contact: "联系我们", order: "在线订购", language: "语言" },
+  nav: { story: "品牌故事", signatures: "招牌菜", menu: "菜单", media: "媒体报道", contact: "联系我们", order: "在线订购", language: "语言" },
   hero: {
     title: "人人可享的清真烧鸭",
     body: "我们沿用超过30年的配方，全天新鲜烧制鸭肉。每一份都皮脆肉嫩。",
@@ -155,6 +157,7 @@ const zh: Dict = {
   },
   signatures: "招牌菜",
   popular: "最受欢迎",
+  fullMenu: "查看完整菜单（PDF，英文）",
   dishes: [
     { name: "烧鸭", desc: "我们将这道经典中式佳肴腌制过夜，再烧至外皮香脆。它始终是我们厨房的主角。" },
     { name: "咖喱烧鸭", desc: "我们为这道烧鸭自制马来西亚风味咖喱酱，再加入青柠，香气清新开胃。" },

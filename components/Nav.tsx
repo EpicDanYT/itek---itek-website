@@ -1,6 +1,7 @@
 "use client";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
+import { menuPdf } from "@/content/site";
 import { dict, href, htmlLang, langNames, langs, type Lang } from "@/content/i18n";
 
 export default function Nav({ lang }: { lang: Lang }) {
@@ -13,9 +14,10 @@ export default function Nav({ lang }: { lang: Lang }) {
         <a href={href(lang, "/")} aria-label="Itek Itek">
           <Image src="/brand/logo-horizontal-green.png" alt="Itek Itek" width={150} height={52} priority className="h-8 w-auto sm:h-11" />
         </a>
-        <nav aria-label="Main" className="order-3 flex w-full justify-between gap-2 pt-2 text-sm font-semibold text-ink/80 lg:order-none lg:ml-auto lg:w-auto lg:gap-6 lg:pt-0">
+        <nav aria-label="Main" className="order-3 flex w-full justify-between gap-2 whitespace-nowrap pt-2 text-xs min-[380px]:text-sm font-semibold text-ink/80 lg:order-none lg:ml-auto lg:w-auto lg:gap-6 lg:pt-0">
           <a href={href(lang, "/") + "#story"} className="hover:text-green">{t.story}</a>
           <a href={href(lang, "/") + "#signatures"} className="hover:text-green">{t.signatures}</a>
+          <a href={menuPdf} target="_blank" rel="noopener" className="hover:text-green">{t.menu}</a>
           <a href={href(lang, "/media/")} className="hover:text-green">{t.media}</a>
           <a href={href(lang, "/contact/")} className="hover:text-green">{t.contact}</a>
         </nav>
