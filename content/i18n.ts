@@ -161,7 +161,7 @@ const zh: Dict = {
   dishes: [
     { name: "烧鸭", desc: "我们将这道经典中式佳肴腌制过夜，再烧至外皮香脆。它始终是我们厨房的主角。" },
     { name: "咖喱烧鸭", desc: "我们为这道烧鸭自制马来西亚风味咖喱酱，再加入青柠，香气清新开胃。" },
-    { name: "招牌咖喱烧鸭河粉", desc: "滑嫩的河粉搭配招牌咖喱和烧鸭。这是我们厨房为 Itek Itek 创作的组合。" },
+    { name: "招牌咖喱烧鸭长粉", desc: "滑嫩的长粉搭配招牌咖喱和烧鸭。这是我们厨房为 Itek Itek 创作的组合。" },
     { name: "小辣椒椰浆鸭配椰浆饭", desc: "我们以地道的 gulai lemak cili api（黄姜小辣椒椰浆汁）搭配烧鸭。酱汁浓郁下饭，让人忍不住添饭。" },
   ],
   reviews: { title: "顾客评价", stars: "五星评价", link: "Google 评价", rating: "Google 评分 {score}（满分 5 分）" },
