@@ -53,6 +53,7 @@ export const bento = {
   poster: "/bento/itek-itek-bento-menu.jpg",
   whatsapp: "60179711160",
   phoneDisplay: "017-971 1160",
+  photos: ["/bento/bento-serving.jpg", "/bento/bento-prep.jpg", "/bento/bento-packed.jpg"],
 } as const;
 
 export const menuPdf = "/menu/itek-itek-menu.pdf";

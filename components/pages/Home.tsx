@@ -61,6 +61,13 @@ export default function Home({ lang }: { lang: Lang }) {
           <a href={bento.poster} target="_blank" rel="noopener" className="mx-auto block w-full max-w-md">
             <Image src={bento.poster} alt={t.bento.alt} width={904} height={1280} sizes="(max-width: 768px) 100vw, 448px" className="h-auto w-full rounded-3xl" />
           </a>
+          <ul className="grid gap-4 sm:grid-cols-3 md:col-span-2">
+            {bento.photos.map((src, i) => (
+              <li key={src} className="relative aspect-[4/5] overflow-hidden rounded-3xl">
+                <Image src={src} alt={t.bento.photos[i]} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" />
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
