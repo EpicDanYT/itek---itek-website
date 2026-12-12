@@ -49,10 +49,10 @@ export const site = {
 export const halalNumber = "MS 1500 2 083-10/2026";
 
 export const signatures = [
-  { name: "Roasted Duck", photo: "/food/whole-duck-hanging.jpg", desc: "Marinated overnight, roasted till the skin crackles. The dish Itek Itek is built on." },
-  { name: "Roasted Duck Curry", photo: "/food/curry-duck-bowl.jpg", desc: "Our roast duck finished in a thick, fragrant curry. Only here." },
-  { name: "Signature Curry Chee Cheong Fun", photo: "/food/curry-ccf.jpg", desc: "Silky rice rolls under curry, topped with roast duck. A KL fusion original." },
-  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/gulai-itik-rice.jpg", desc: "Authentic gulai lemak cili api with Roast Duck is a perfect combination." },
+  { name: "Roasted Duck", photo: "/food/whole-duck-hanging.jpg", desc: "A Chinese classic, marinated overnight and roasted till the skin crackles. The dish Itek Itek is built on." },
+  { name: "Roasted Duck Curry", photo: "/food/curry-duck-bowl.jpg", desc: "We make our own curry sauce, Malaysian style. Fragrant and refreshing, with a touch of lime sourness instead of a heavy, creamy finish." },
+  { name: "Signature Curry Roast Duck Flat Rice Noodle", photo: "/food/curry-ccf.jpg", desc: "Flat rice noodles, our signature curry and roast duck. A combination you'll only find at Itek Itek, and one that will surprise your taste buds." },
+  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/gulai-itik-rice.jpg", desc: "Authentic gulai lemak cili api with roast duck. So savoury you'll keep adding rice." },
 ];
 
 export const videos = [

@@ -12,7 +12,7 @@ export default function Home() {
             <HalalBadge />
             <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">Halal roast duck, for everyone.</h1>
             <p className="lead mt-6 max-w-lg text-white/85">
-              Crispy skin, juicy meat, roasted fresh through the day from a 1983 recipe.
+              Crispy skin, juicy meat, roasted fresh through the day from a recipe more than 30 years old.
             </p>
             <a href="/order/" className="btn-yolk mt-8">Order online</a>
           </div>
