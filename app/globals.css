@@ -53,3 +53,13 @@
   66% { opacity: 0.25; }
   82% { opacity: 0.6; }
 }
+
+/* Draws the eye to the menu, bento menu and article buttons. Stops while the visitor is on the button. */
+.btn-attn { animation: attn-ring 2s ease-out infinite; }
+.btn-attn:hover, .btn-attn:focus-visible { animation: none; }
+.attn-arrow { display: inline-block; animation: attn-nudge 1s ease-in-out infinite; }
+@keyframes attn-ring {
+  0% { box-shadow: 0 0 0 0 rgba(15, 118, 80, 0.55); }
+  70%, 100% { box-shadow: 0 0 0 14px rgba(15, 118, 80, 0); }
+}
+@keyframes attn-nudge { 50% { transform: translateX(5px); } }

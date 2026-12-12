@@ -20,7 +20,7 @@ export default function Media({ lang }: { lang: Lang }) {
                 <p className="rounded-full bg-yolk px-3 py-1 text-sm font-bold text-ink">{item.outlet} · {t.press[i].date}</p>
                 <h2 lang="en" className="mt-4 text-2xl font-bold leading-snug text-green sm:text-3xl">{item.title}</h2>
                 <p className="mt-4 leading-relaxed text-ink/75">{t.press[i].summary}</p>
-                <a href={item.url} target="_blank" rel="noopener noreferrer" className="btn-green mt-6">{t.read}</a>
+                <a href={item.url} target="_blank" rel="noopener noreferrer" className="btn-attn btn-green mt-6">{t.read} <span aria-hidden="true" className="attn-arrow">→</span></a>
               </div>
             </li>
           ))}

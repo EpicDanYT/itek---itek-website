@@ -48,7 +48,7 @@ export default function Home({ lang }: { lang: Lang }) {
         </ul>
         <div className="mt-10 flex flex-wrap gap-3">
           <a href={order} className="btn-green">{t.nav.order}</a>
-          <a href={menuPdf} target="_blank" rel="noopener" className="btn-outline-green">{t.fullMenu}</a>
+          <a href={menuPdf} target="_blank" rel="noopener" className="btn-attn btn-outline-green">{t.fullMenu} <span aria-hidden="true" className="attn-arrow">→</span></a>
         </div>
       </section>
 
@@ -59,7 +59,7 @@ export default function Home({ lang }: { lang: Lang }) {
             <p className="lead mt-6 max-w-lg">{t.bento.body}</p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a href={`https://wa.me/${bento.whatsapp}?text=${encodeURIComponent(t.bento.message)}`} className="btn-green">{t.bento.order}</a>
-              <a href={bento.poster} target="_blank" rel="noopener" className="btn-outline-green">{t.bento.view}</a>
+              <a href={bento.poster} target="_blank" rel="noopener" className="btn-attn btn-outline-green">{t.bento.view} <span aria-hidden="true" className="attn-arrow">→</span></a>
             </div>
             <p className="mt-4 font-semibold text-green">WhatsApp {bento.phoneDisplay}</p>
           </div>
