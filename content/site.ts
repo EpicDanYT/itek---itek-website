@@ -48,6 +48,13 @@ export const site = {
 export const halalNumber = "JAKIM.700-2/3/2 083-10/2026";
 export const halalCertificate = "/halal/itek-itek-halal-certificate.jpg";
 
+// Corporate bento orders use their own WhatsApp number, as printed on the poster.
+export const bento = {
+  poster: "/bento/itek-itek-bento-menu.jpg",
+  whatsapp: "60179711160",
+  phoneDisplay: "017-971 1160",
+} as const;
+
 export const menuPdf = "/menu/itek-itek-menu.pdf";
 
 // Dish photos, in the same order as `dishes` in content/i18n.ts.

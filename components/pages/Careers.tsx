@@ -5,22 +5,26 @@ import { dict, type Lang } from "@/content/i18n";
 export default function Careers({ lang }: { lang: Lang }) {
   const t = dict[lang].careers;
   return (
-    <section className="container-x grid items-center gap-10 py-16 md:grid-cols-2">
-      <div className="text-lg">
+    <section className="container-x py-16">
+      <div className="max-w-2xl text-lg">
         <h1 className="display text-5xl text-green sm:text-6xl">{t.title}</h1>
-        <p className="lead mt-6 max-w-lg">{t.body}</p>
-        <dl className="mt-8 grid gap-4">
-          <div>
-            <dt className="text-sm font-semibold text-ink/60">{t.call}</dt>
-            <dd><a href={`tel:${site.phoneE164}`} className="font-semibold text-green">{site.phoneDisplay}</a></dd>
-          </div>
+        <p className="lead mt-6">{t.body}</p>
+        <a href={`mailto:${site.email}?subject=${encodeURIComponent(t.subject)}`} className="btn-green mt-8">{t.apply}</a>
+        <dl className="mt-8 flex flex-wrap gap-x-12 gap-y-4">
           <div>
             <dt className="text-sm font-semibold text-ink/60">{t.email}</dt>
             <dd><a href={`mailto:${site.email}`} className="break-all font-semibold text-green">{site.email}</a></dd>
           </div>
+          <div>
+            <dt className="text-sm font-semibold text-ink/60">{t.call}</dt>
+            <dd><a href={`tel:${site.phoneE164}`} className="font-semibold text-green">{site.phoneDisplay}</a></dd>
+          </div>
         </dl>
       </div>
-      <Image src="/food/careers-team.jpg" alt={t.photo} width={756} height={945} sizes="(max-width: 768px) 100vw, 50vw" className="mx-auto h-auto w-full max-w-md rounded-3xl" />
+      <div className="mt-12 grid gap-6 sm:grid-cols-2">
+        <Image src="/food/careers-celebration.jpg" alt={t.teamPhoto} width={960} height={1200} sizes="(max-width: 640px) 100vw, 50vw" className="aspect-[4/5] w-full rounded-3xl object-cover" />
+        <Image src="/food/careers-team.jpg" alt={t.photo} width={756} height={945} sizes="(max-width: 640px) 100vw, 50vw" className="aspect-[4/5] w-full rounded-3xl object-cover" />
+      </div>
     </section>
   );
 }

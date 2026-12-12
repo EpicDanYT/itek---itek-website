@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { site, signaturePhotos, googleRating, menuPdf } from "@/content/site";
+import { site, signaturePhotos, googleRating, menuPdf, bento } from "@/content/site";
 import { dict, href, type Lang } from "@/content/i18n";
 import Hours from "@/components/Hours";
 import HalalBadge from "@/components/HalalBadge";
@@ -44,6 +44,23 @@ export default function Home({ lang }: { lang: Lang }) {
         <div className="mt-10 flex flex-wrap gap-3">
           <a href={order} className="btn-green">{t.nav.order}</a>
           <a href={menuPdf} target="_blank" rel="noopener" className="btn-outline-green">{t.fullMenu}</a>
+        </div>
+      </section>
+
+      <section id="bento" className="scroll-mt-28 border-t border-green/10 lg:scroll-mt-20">
+        <div className="container-x grid items-center gap-10 py-20 md:grid-cols-2">
+          <div>
+            <h2 className="display text-5xl text-green sm:text-6xl">{t.bento.title}</h2>
+            <p className="lead mt-6 max-w-lg">{t.bento.body}</p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <a href={`https://wa.me/${bento.whatsapp}?text=${encodeURIComponent(t.bento.message)}`} className="btn-green">{t.bento.order}</a>
+              <a href={bento.poster} target="_blank" rel="noopener" className="btn-outline-green">{t.bento.view}</a>
+            </div>
+            <p className="mt-4 font-semibold text-green">WhatsApp {bento.phoneDisplay}</p>
+          </div>
+          <a href={bento.poster} target="_blank" rel="noopener" className="mx-auto block w-full max-w-md">
+            <Image src={bento.poster} alt={t.bento.alt} width={904} height={1280} sizes="(max-width: 768px) 100vw, 448px" className="h-auto w-full rounded-3xl" />
+          </a>
         </div>
       </section>
 

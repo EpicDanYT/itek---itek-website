@@ -56,7 +56,8 @@ const en = {
     promoLabels: ["Itek Itek duck mascots, part 1", "Itek Itek duck mascots, part 2"],
     press: [{ date: "June 2023", summary: "Malay friends told founder Mandy Tong how hard they found it to get halal roast duck, so she turned to her mother's recipe from a Pudu market stall. Claudia Khaw tells the story of our earlier Damansara Jaya restaurant and its aim of bringing all Malaysians to one table." }],
   },
-  careers: { title: "Join our team", body: "We are always open to hiring new staff. If you would like to work with us, call us or send us an email.", call: "Call", email: "Email", photo: "Itek Itek staff packing meal sets" },
+  careers: { title: "Join our team", body: "We welcome applications from people who would like to join our team, and we consider new applicants throughout the year. Please send your resume to us by email. You are also welcome to call us about current openings.", apply: "Send your resume", subject: "Job application", teamPhoto: "Itek Itek team members celebrating a birthday", call: "Call", email: "Email", photo: "Itek Itek staff packing meal sets" },
+  bento: { title: "Corporate bento", body: "We prepare bento sets for offices, meetings, training sessions and events, from RM16.80 per pack. The minimum order is 15 packs, and we deliver across the Klang Valley with charges that vary by location. Send us your date, number of packs and bento numbers on WhatsApp.", order: "Order on WhatsApp", view: "View bento menu", alt: "Itek Itek corporate bento menu, from RM16.80 per pack", message: "Hello Itek Itek, I would like to order corporate bento." },
   contact: {
     title: "Contact us",
     lead: "Choose a topic below to send us a message on WhatsApp.",
@@ -127,7 +128,8 @@ const ms: Dict = {
     promoLabels: ["Maskot itik Itek Itek, bahagian 1", "Maskot itik Itek Itek, bahagian 2"],
     press: [{ date: "Jun 2023", summary: "Rakan-rakan Melayu memberitahu pengasas Mandy Tong betapa sukarnya mencari itik panggang halal, lalu beliau menggunakan resipi ibunya dari gerai di Pasar Pudu. Claudia Khaw menceritakan kisah restoran terdahulu kami di Damansara Jaya dan hasratnya menyatukan semua rakyat Malaysia di satu meja." }],
   },
-  careers: { title: "Sertai pasukan kami", body: "Kami sentiasa mengalu-alukan pekerja baharu. Jika anda berminat bekerja dengan kami, hubungi kami atau hantar e-mel.", call: "Telefon", email: "E-mel", photo: "Kakitangan Itek Itek menyediakan set makanan" },
+  careers: { title: "Sertai pasukan kami", body: "Kami mengalu-alukan permohonan daripada mereka yang ingin menyertai pasukan kami, dan kami mempertimbangkan pemohon baharu sepanjang tahun. Sila hantar resume anda kepada kami melalui e-mel. Anda juga boleh menghubungi kami untuk bertanya tentang kekosongan semasa.", apply: "Hantar resume anda", subject: "Permohonan kerja", teamPhoto: "Pasukan Itek Itek meraikan hari lahir", call: "Telefon", email: "E-mel", photo: "Kakitangan Itek Itek menyediakan set makanan" },
+  bento: { title: "Bento korporat", body: "Kami menyediakan set bento untuk pejabat, mesyuarat, sesi latihan dan majlis, bermula RM16.80 sepek. Pesanan minimum ialah 15 pek, dan kami menghantar ke seluruh Lembah Klang dengan caj mengikut lokasi. Hantar tarikh, jumlah pek dan nombor bento pilihan anda melalui WhatsApp.", order: "Pesan melalui WhatsApp", view: "Lihat menu bento (Bahasa Inggeris)", alt: "Menu bento korporat Itek Itek, bermula RM16.80 sepek", message: "Helo Itek Itek, saya ingin memesan bento korporat." },
   contact: {
     title: "Hubungi kami",
     lead: "Pilih topik di bawah untuk menghantar mesej kepada kami di WhatsApp.",
@@ -196,7 +198,8 @@ const zh: Dict = {
     promoLabels: ["Itek Itek 鸭子吉祥物（一）", "Itek Itek 鸭子吉祥物（二）"],
     press: [{ date: "2023年6月", summary: "马来朋友告诉创办人 Mandy Tong，清真烧鸭很难找到，于是她沿用母亲在半山芭（Pudu）巴刹摊位的配方。Claudia Khaw 讲述了我们早前在 Damansara Jaya 的餐厅，以及让各族马来西亚人同桌用餐的心愿。" }],
   },
-  careers: { title: "加入我们的团队", body: "我们长期招聘新员工。如果您有兴趣与我们共事，欢迎致电或发送电子邮件给我们。", call: "电话", email: "电邮", photo: "Itek Itek 员工正在打包套餐" },
+  careers: { title: "加入我们的团队", body: "我们欢迎有意加入团队的人士应聘，全年接受新的申请。请通过电子邮件将您的简历发送给我们。您也可以致电查询目前的空缺。", apply: "发送简历", subject: "求职申请", teamPhoto: "Itek Itek 团队成员一起庆祝生日", call: "电话", email: "电邮", photo: "Itek Itek 员工正在打包套餐" },
+  bento: { title: "企业便当", body: "我们为办公室、会议、培训和活动准备便当套餐，每份 RM16.80 起。最低订购量为 15 份，配送范围覆盖巴生谷，运费视地点而定。请通过 WhatsApp 发送日期、份数和便当编号给我们。", order: "通过 WhatsApp 订购", view: "查看便当菜单（英文）", alt: "Itek Itek 企业便当菜单，每份 RM16.80 起", message: "您好 Itek Itek，我想订购企业便当。" },
   contact: {
     title: "联系我们",
     lead: "请选择以下主题，通过 WhatsApp 给我们发送信息。",
