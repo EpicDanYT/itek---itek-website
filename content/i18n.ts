@@ -93,7 +93,7 @@ const ms: Dict = {
   },
   signatures: "Hidangan istimewa",
   popular: "Paling popular",
-  fullMenu: "Lihat menu penuh (PDF, Bahasa Inggeris)",
+  fullMenu: "Lihat menu penuh (PDF, Inggeris dan Cina)",
   dishes: [
     { name: "Itik Panggang", desc: "Kami memerap hidangan klasik Cina ini semalaman dan memanggangnya sehingga kulitnya rangup. Ia kekal sebagai tunjang dapur kami." },
     { name: "Kari Itik Panggang", desc: "Kami memasak sendiri kuah kari gaya Malaysia untuk itik panggang ini. Sedikit limau nipis memberikan rasa yang wangi dan menyegarkan." },
@@ -157,7 +157,7 @@ const zh: Dict = {
   },
   signatures: "招牌菜",
   popular: "最受欢迎",
-  fullMenu: "查看完整菜单（PDF，英文）",
+  fullMenu: "查看完整菜单（PDF，中英对照）",
   dishes: [
     { name: "烧鸭", desc: "我们将这道经典中式佳肴腌制过夜，再烧至外皮香脆。它始终是我们厨房的主角。" },
     { name: "咖喱烧鸭", desc: "我们为这道烧鸭自制马来西亚风味咖喱酱，再加入青柠，香气清新开胃。" },
