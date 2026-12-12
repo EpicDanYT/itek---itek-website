@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="container-x grid gap-10 py-14 md:grid-cols-3">
         <div>
           <Image src="/brand/logo-horizontal-white.png" alt="Itek Itek" width={180} height={62} className="h-14 w-auto" />
-          <p className="mt-4 max-w-xs text-white/75">Halal roast duck for every Malaysian. All meals are better shared. Two are better than one.</p>
+          <p className="mt-4 max-w-xs text-white/75">Halal roast duck for every Malaysian. Every meal is better shared, because two are better than one.</p>
           <HalalBadge className="mt-5" />
           <div className="mt-5 flex gap-4 text-sm font-semibold">
             <a href={site.social.instagram} className="underline-offset-4 hover:underline">Instagram</a>

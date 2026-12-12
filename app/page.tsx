@@ -12,7 +12,7 @@ export default function Home() {
             <HalalBadge />
             <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">Halal roast duck, for everyone.</h1>
             <p className="lead mt-6 max-w-lg text-white/85">
-              Crispy skin, juicy meat, roasted fresh through the day from a recipe more than 30 years old.
+              Crisp skin and succulent meat, roasted fresh throughout the day using a recipe refined over more than 30 years.
             </p>
             <a href="/order/" className="btn-yolk mt-8">Order online</a>
           </div>
@@ -23,7 +23,7 @@ export default function Home() {
       </section>
 
       <section id="signatures" className="container-x scroll-mt-20 py-20">
-        <h2 className="display text-5xl text-green sm:text-6xl">What to order</h2>
+        <h2 className="display text-5xl text-green sm:text-6xl">Our signatures</h2>
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {signatures.map((dish) => (
             <li key={dish.name}>
@@ -40,7 +40,7 @@ export default function Home() {
 
       <section className="bg-green-deep py-20 text-white">
         <div className="container-x">
-          <h2 className="display text-center text-5xl sm:text-6xl">Tried and tasted</h2>
+          <h2 className="display text-center text-5xl sm:text-6xl">As featured by food reviewers</h2>
           <div className="mx-auto mt-10 grid max-w-2xl gap-6 sm:grid-cols-2">
             {videos.map((v) => (
               <video key={v.src} src={v.src} poster={v.poster} aria-label={v.label} controls playsInline preload="none" className="aspect-[9/16] w-full rounded-3xl bg-black object-cover" />
@@ -50,7 +50,7 @@ export default function Home() {
       </section>
 
       <section id="reviews" className="container-x py-20">
-        <h2 className="display text-5xl text-green sm:text-6xl">What customers say</h2>
+        <h2 className="display text-5xl text-green sm:text-6xl">What our guests say</h2>
         <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {reviews.map((r) => (
             <li key={r.name} className="rounded-3xl border-2 border-green/15 bg-white p-6">
@@ -67,21 +67,21 @@ export default function Home() {
         <div className="container-x max-w-3xl text-lg leading-relaxed text-white/90 [&_p]:mt-5">
           <h2 className="display text-5xl sm:text-6xl">Our story</h2>
           <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
-          <p>Many people ask us, why is our brand called ITEK ITEK?</p>
-          <p>The answer is simple. ITEK ITEK is built on the belief that 2 are better than 1.</p>
-          <p>The name &ldquo;ITEK ITEK&rdquo; represents two ducks walking side by side. It symbolizes togetherness, family, friendship, teamwork, partnership, and community. In life, none of us are meant to walk alone.</p>
+          <p>People often ask why our brand is called ITEK ITEK.</p>
+          <p>The answer is simple: we built ITEK ITEK on the belief that two are better than one.</p>
+          <p>The name &ldquo;ITEK ITEK&rdquo; represents two ducks walking side by side. It symbolizes togetherness, family, friendship, teamwork, partnership, and community. In life, none of us is meant to walk alone.</p>
           <p>When one is tired, the other encourages.<br />When one is weak, the other supports.<br />When life gets heavy, we carry it together.</p>
           <p className="display text-4xl text-yolk">&ldquo;Two Are Better Than One.&rdquo;</p>
-          <p>At ITEK ITEK, we believe food is more than just eating. Food brings people together. It creates conversations, strengthens relationships, and creates memories around the dining table.</p>
+          <p>At ITEK ITEK, we believe food is about more than eating. It brings people together, sparks conversation, strengthens relationships, and creates memories around the table.</p>
           <p>Our vision is to build Malaysia&apos;s most trusted halal roast duck brand, bringing people together through authentic food, strong values, and meaningful experiences.</p>
-          <p>Our mission is to serve great halal roast duck, build a culture of teamwork and excellence, and create a business that benefits our customers, team members, partners, and future generations.</p>
+          <p>Our mission is to serve exceptional halal roast duck, build a culture of teamwork and excellence, and create a business that benefits our customers, team members, partners, and future generations.</p>
           <p className="font-semibold">Because at ITEK ITEK, food is meant to be shared, and everything is better together.</p>
         </div>
       </section>
 
       <section id="visit" className="container-x grid scroll-mt-20 gap-10 py-20 md:grid-cols-2">
         <div>
-          <h2 className="display text-5xl text-green sm:text-6xl">Come by</h2>
+          <h2 className="display text-5xl text-green sm:text-6xl">Visit us</h2>
           <address className="mt-6 not-italic text-lg leading-relaxed">
             {site.address.unit}<br />{site.address.street}<br />{site.address.city}
           </address>
