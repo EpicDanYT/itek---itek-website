@@ -17,7 +17,7 @@ export default function Home() {
             <a href="/order/" className="btn-yolk mt-8">Order online</a>
           </div>
           <div className="relative aspect-[554/390] overflow-hidden rounded-3xl">
-            <Image src="/food/roast-duck-platter.jpg" alt="Whole roast duck on a platter" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+            <Image src="/food/gulai-lemak-roast-duck.jpg" alt="Whole roast duck in gulai lemak cili api sauce" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
       </section>
