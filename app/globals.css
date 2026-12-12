@@ -39,3 +39,12 @@
   .marquee { overflow-x: auto; }
   .marquee-copy { display: none; }
 }
+
+/* Embers over the charcoal. Hidden at rest, so they disappear when motion is turned off. */
+.ember { position: absolute; border-radius: 9999px; opacity: 0; background: #ffe3a3; box-shadow: 0 0 10px 4px rgba(255, 128, 24, 0.85); animation: ember linear infinite; }
+@keyframes ember {
+  0% { opacity: 0; transform: translate(0, 0) scale(1); }
+  10% { opacity: 1; }
+  70% { opacity: 0.85; }
+  100% { opacity: 0; transform: translate(var(--drift), -48cqh) scale(0.35); }
+}
