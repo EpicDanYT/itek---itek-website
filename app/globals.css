@@ -12,6 +12,8 @@
 
 @layer components {
   .display { @apply font-display uppercase leading-[0.9] tracking-[0.01em]; }
+  /* Chinese characters need more line height than the Latin display font. */
+  :lang(zh-Hans) .display { @apply leading-[1.2]; }
   .container-x { @apply mx-auto w-full max-w-6xl px-5 sm:px-8; }
   .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 font-semibold text-[15px] transition-colors; }
   .btn-yolk { @apply btn bg-yolk text-ink hover:bg-[#f7a300]; }

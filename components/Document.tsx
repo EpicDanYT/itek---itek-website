@@ -1,18 +1,22 @@
 import type { Metadata } from "next";
 import localFont from "next/font/local";
-import "./globals.css";
+import "@/app/globals.css";
 import { site } from "@/content/site";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import { dict, htmlLang, type Lang } from "@/content/i18n";
 
 const bolden = localFont({ src: "../public/fonts/Bolden.otf", variable: "--font-bolden", display: "swap" });
 
-export const metadata: Metadata = {
-  title: { default: `${site.name}, Halal Roast Duck at KL Gateway Mall`, template: `%s | ${site.name}` },
-  description: site.description,
-  icons: { icon: "/brand/favicon.png" },
-  openGraph: { title: site.name, description: site.description, type: "website", locale: "en_MY" },
-};
+export function siteMetadata(lang: Lang): Metadata {
+  const t = dict[lang].meta;
+  return {
+    title: { default: `${site.name}, ${t.title}`, template: `%s | ${site.name}` },
+    description: t.description,
+    icons: { icon: "/brand/favicon.png" },
+    openGraph: { title: site.name, description: t.description, type: "website", locale: htmlLang[lang] },
+  };
+}
 
 // "8:00 am" -> "08:00", "10:00 pm" -> "22:00"
 function to24(t: string) {
@@ -48,14 +52,14 @@ const jsonLd = {
   sameAs: [site.social.instagram, site.social.facebook],
 };
 
-export default function RootLayout({ children }: { children: React.ReactNode }) {
+export default function Document({ lang, children }: { lang: Lang; children: React.ReactNode }) {
   return (
-    <html lang="en" className={bolden.variable}>
+    <html lang={htmlLang[lang]} className={bolden.variable}>
       <body>
-        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-yolk focus:px-4 focus:py-2">Skip to content</a>
-        <Nav />
+        <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-yolk focus:px-4 focus:py-2">{dict[lang].skip}</a>
+        <Nav lang={lang} />
         <main id="main">{children}</main>
-        <Footer />
+        <Footer lang={lang} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
     </html>

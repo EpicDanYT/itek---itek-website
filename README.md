@@ -19,3 +19,7 @@ Static Next.js site. No database, no CMS: content lives in one file.
 Or from the terminal: `npx vercel` (first time) then `npx vercel --prod`.
 
 Every `git push` redeploys automatically.
+
+## Languages
+
+English is at `/`, Malay at `/ms/` and Chinese at `/zh/`. All wording for the three languages is in `content/i18n.ts`, so edit them together. Page layouts are in `components/pages/`.

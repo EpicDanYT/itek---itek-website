@@ -7,9 +7,6 @@ export const site = {
   name: "Itek Itek",
   legalName: "Itek Kita Sdn Bhd",
   tagline: "Let's take a quack!",
-  descriptor: "Halal roast duck, Malaysian Chinese kitchen",
-  description:
-    "Itek Itek serves halal-certified roast duck at KL Gateway Mall, Kuala Lumpur. You can order our signature dishes online.",
 
   phoneDisplay: "+60 12-698 7717",
   phoneE164: "+60126987717",
@@ -24,7 +21,7 @@ export const site = {
   },
   mapsQuery: "Itek Itek KL Gateway Mall, Jalan Kerinchi, 59200 Kuala Lumpur",
   mapsLink:
-    "https://www.google.com/maps/search/?api=1&query=Itek+Itek+KL+Gateway+Mall+Jalan+Kerinchi+Kuala+Lumpur",
+    "https://www.google.com/maps/search/?api=1&query=Itek+Itek+KL+Gateway+Mall&query_place_id=ChIJSddROFlJzDER22EVXq9F8Es",
 
   // Order matters: Monday first.
   hours: [
@@ -48,11 +45,12 @@ export const site = {
 
 export const halalNumber = "MS 1500 2 083-10/2026";
 
-export const signatures = [
-  { name: "Roasted Duck", photo: "/food/roasted-duck-platter.jpg", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
-  { name: "Roasted Duck Curry", photo: "/food/curry-roast-duck.jpg", desc: "We prepare our own Malaysian-style curry sauce for this roast duck. A measure of lime gives it a fragrant, refreshing finish." },
-  { name: "Signature Curry Roast Duck Flat Rice Noodle", photo: "/food/curry-ccf.jpg", desc: "We serve silky flat rice noodles with our signature curry and roast duck. Our kitchen created this pairing for Itek Itek." },
-  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/nasi-lemak-gulai-duck.jpg", desc: "We pair our roast duck with an authentic gulai lemak cili api sauce. Its rich, savoury flavour goes well with extra rice." },
+// Dish photos, in the same order as `dishes` in content/i18n.ts.
+export const signaturePhotos = [
+  "/food/roasted-duck-platter.jpg",
+  "/food/curry-roast-duck.jpg",
+  "/food/curry-ccf.jpg",
+  "/food/nasi-lemak-gulai-duck.jpg",
 ];
 
 export const videos = [
@@ -70,14 +68,11 @@ export const reviews = [
   { name: "Witra Widana", text: "Delicious food, clean place, Best." },
 ];
 
-// Press coverage shown on the Media page. Write summaries in your own words.
+// Press coverage shown on the Media page. Dates and summaries are in content/i18n.ts.
 export const press = [
   {
     outlet: "Vulcan Post",
-    date: "June 2023",
     title: "In the spirit of muhibbah, she started a halal roast duck restaurant to cater to all M'sians",
-    summary:
-      "Claudia Khaw profiles founder Mandy Tong, who adapted her mother's market-stall roast duck recipe so that Malaysians of all backgrounds could eat together. The article covers our earlier restaurant in Damansara Jaya.",
     url: "https://vulcanpost.com/831232/itek-itik-malaysia-halal-roast-duck-restaurant-petaling-jaya/",
   },
 ];

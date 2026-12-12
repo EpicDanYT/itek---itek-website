@@ -1,0 +1,197 @@
+// All visible wording, in English, Malay and Simplified Chinese.
+// When you change one language, change the other two as well.
+
+export const langs = ["en", "ms", "zh"] as const;
+export type Lang = (typeof langs)[number];
+
+export const htmlLang: Record<Lang, string> = { en: "en-MY", ms: "ms-MY", zh: "zh-Hans" };
+export const langNames: Record<Lang, string> = { en: "EN", ms: "BM", zh: "中文" };
+
+export const href = (lang: Lang, path: string) => (lang === "en" ? path : `/${lang}${path}`);
+
+const en = {
+  meta: {
+    title: "Halal Roast Duck at KL Gateway Mall",
+    description: "Itek Itek serves halal-certified roast duck at KL Gateway Mall, Kuala Lumpur. You can order our signature dishes online.",
+    media: "Read press coverage of Itek Itek and watch food reviewers try our roast duck.",
+    contact: "Message Itek Itek on WhatsApp, call us or visit us at KL Gateway Mall, Kuala Lumpur.",
+    order: "You can order Itek Itek roast duck dishes online. We offer delivery and pick-up.",
+  },
+  skip: "Skip to content",
+  nav: { story: "Our story", signatures: "Signatures", media: "Media", contact: "Contact us", order: "Order online", language: "Language" },
+  hero: {
+    title: "Halal roast duck for everyone",
+    body: "We roast our duck fresh throughout the day using a recipe more than 30 years old. Each serving brings you crisp skin and succulent meat.",
+    photo: "Whole roast duck over glowing charcoal",
+    halal: "Malaysia halal certification logo",
+  },
+  signatures: "Our signatures",
+  popular: "Most popular",
+  dishes: [
+    { name: "Roasted Duck", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
+    { name: "Roasted Duck Curry", desc: "We prepare our own Malaysian-style curry sauce for this roast duck. A measure of lime gives it a fragrant, refreshing finish." },
+    { name: "Signature Curry Roast Duck Flat Rice Noodle", desc: "We serve silky flat rice noodles with our signature curry and roast duck. Our kitchen created this pairing for Itek Itek." },
+    { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "We pair our roast duck with an authentic gulai lemak cili api sauce. Its rich, savoury flavour goes well with extra rice." },
+  ],
+  reviews: { title: "What our guests say", stars: "5 out of 5 stars", link: "Read on Google" },
+  story: {
+    title: "Our story",
+    paragraphs: [
+      "We named our restaurant ITEK ITEK because two are better than one. Two ducks walking side by side remind us of family, friendship and teamwork, where people encourage one another and share the load. We bring that spirit to every meal we serve.",
+      "Our vision is to build Malaysia's most trusted halal roast duck brand. We work towards it with authentic food, high standards and care for our customers, team members and partners.",
+    ],
+  },
+  visit: { title: "Visit us", whatsapp: "WhatsApp us", directions: "Directions", map: "Map to Itek Itek at KL Gateway Mall" },
+  media: {
+    title: "In the media",
+    read: "Read the article",
+    videos: "Watch the reviews",
+    videoLabels: ["A family meal at Itek Itek", "Jomkita tries Itek Itek"],
+    press: [{ date: "June 2023", summary: "Claudia Khaw profiles founder Mandy Tong, who adapted her mother's market-stall roast duck recipe so that Malaysians of all backgrounds could eat together. The article covers our earlier restaurant in Damansara Jaya." }],
+  },
+  contact: {
+    title: "Contact us",
+    lead: "Choose a topic below to send us a message on WhatsApp.",
+    visit: "Visit or call",
+    enquiries: [
+      { label: "General question", message: "Hello Itek Itek, I have a question." },
+      { label: "Share feedback", message: "Hello Itek Itek, I would like to share some feedback." },
+      { label: "Media and partnerships", message: "Hello Itek Itek, I have a media or partnership enquiry." },
+    ],
+  },
+  order: { title: "Order online", open: "Open full-screen e-shop", frame: "Itek Itek e-shop" },
+  footer: {
+    blurb: "We serve halal roast duck to Malaysians from all backgrounds. Our table welcomes families, friends and colleagues who enjoy sharing a meal.",
+    find: "Find us",
+    directions: "Get directions",
+    hours: "Opening hours",
+    certified: "Itek Itek is a halal-certified restaurant.",
+  },
+  days: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"],
+};
+
+export type Dict = typeof en;
+
+const ms: Dict = {
+  meta: {
+    title: "Itik Panggang Halal di KL Gateway Mall",
+    description: "Itek Itek menghidangkan itik panggang yang disahkan halal di KL Gateway Mall, Kuala Lumpur. Anda boleh memesan hidangan istimewa kami secara dalam talian.",
+    media: "Baca liputan media tentang Itek Itek dan tonton pengulas makanan mencuba itik panggang kami.",
+    contact: "Hantar mesej kepada Itek Itek di WhatsApp, hubungi kami atau kunjungi kami di KL Gateway Mall, Kuala Lumpur.",
+    order: "Anda boleh memesan hidangan itik panggang Itek Itek secara dalam talian. Kami menawarkan penghantaran dan ambil sendiri.",
+  },
+  skip: "Langkau ke kandungan",
+  nav: { story: "Kisah kami", signatures: "Menu istimewa", media: "Media", contact: "Hubungi kami", order: "Pesan online", language: "Bahasa" },
+  hero: {
+    title: "Itik panggang halal untuk semua",
+    body: "Kami memanggang itik segar sepanjang hari menggunakan resipi yang berusia lebih 30 tahun. Setiap hidangan memberikan anda kulit yang rangup dan isi yang berjus.",
+    photo: "Seekor itik panggang di atas bara arang",
+    halal: "Logo pensijilan halal Malaysia",
+  },
+  signatures: "Hidangan istimewa",
+  popular: "Paling popular",
+  dishes: [
+    { name: "Itik Panggang", desc: "Kami memerap hidangan klasik Cina ini semalaman dan memanggangnya sehingga kulitnya rangup. Ia kekal sebagai tunjang dapur kami." },
+    { name: "Kari Itik Panggang", desc: "Kami memasak sendiri kuah kari gaya Malaysia untuk itik panggang ini. Sedikit limau nipis memberikan rasa yang wangi dan menyegarkan." },
+    { name: "Mi Beras Leper Kari Itik Panggang Istimewa", desc: "Kami menghidangkan mi beras leper yang lembut bersama kari istimewa dan itik panggang. Dapur kami mencipta gandingan ini khas untuk Itek Itek." },
+    { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "Kami menggandingkan itik panggang dengan kuah gulai lemak cili api yang asli. Rasanya yang pekat dan berlemak membuat anda mahu tambah nasi." },
+  ],
+  reviews: { title: "Kata pelanggan kami", stars: "5 daripada 5 bintang", link: "Baca di Google" },
+  story: {
+    title: "Kisah kami",
+    paragraphs: [
+      "Kami menamakan restoran ini ITEK ITEK kerana berdua lebih baik daripada seorang. Dua ekor itik yang berjalan seiringan mengingatkan kami kepada keluarga, persahabatan dan kerja berpasukan, apabila kita saling memberi semangat dan berkongsi beban. Kami membawa semangat itu dalam setiap hidangan.",
+      "Visi kami ialah membina jenama itik panggang halal yang paling dipercayai di Malaysia. Kami berusaha mencapainya melalui makanan yang asli, standard yang tinggi serta keprihatinan terhadap pelanggan, pasukan dan rakan kongsi kami.",
+    ],
+  },
+  visit: { title: "Kunjungi kami", whatsapp: "WhatsApp kami", directions: "Arah perjalanan", map: "Peta ke Itek Itek di KL Gateway Mall" },
+  media: {
+    title: "Liputan media",
+    read: "Baca artikel (Bahasa Inggeris)",
+    videos: "Tonton ulasan",
+    videoLabels: ["Santapan keluarga di Itek Itek", "Jomkita mencuba Itek Itek"],
+    press: [{ date: "Jun 2023", summary: "Claudia Khaw menulis tentang pengasas Mandy Tong, yang menyesuaikan resipi itik panggang gerai ibunya supaya rakyat Malaysia daripada semua latar belakang dapat makan bersama. Artikel ini mengenai restoran terdahulu kami di Damansara Jaya." }],
+  },
+  contact: {
+    title: "Hubungi kami",
+    lead: "Pilih topik di bawah untuk menghantar mesej kepada kami di WhatsApp.",
+    visit: "Kunjungi atau telefon",
+    enquiries: [
+      { label: "Pertanyaan umum", message: "Helo Itek Itek, saya ada soalan." },
+      { label: "Kongsi maklum balas", message: "Helo Itek Itek, saya ingin berkongsi maklum balas." },
+      { label: "Media dan kerjasama", message: "Helo Itek Itek, saya ada pertanyaan tentang media atau kerjasama." },
+    ],
+  },
+  order: { title: "Pesan online", open: "Buka e-kedai skrin penuh", frame: "E-kedai Itek Itek" },
+  footer: {
+    blurb: "Kami menghidangkan itik panggang halal kepada rakyat Malaysia daripada semua latar belakang. Meja kami mengalu-alukan keluarga, rakan dan rakan sekerja yang gemar makan bersama.",
+    find: "Cari kami",
+    directions: "Dapatkan arah",
+    hours: "Waktu operasi",
+    certified: "Itek Itek ialah restoran yang disahkan halal.",
+  },
+  days: ["Isn", "Sel", "Rab", "Kha", "Jum", "Sab", "Ahd"],
+};
+
+const zh: Dict = {
+  meta: {
+    title: "KL Gateway Mall 清真烧鸭",
+    description: "Itek Itek 在吉隆坡 KL Gateway Mall 供应清真认证烧鸭。您可以在线订购我们的招牌菜。",
+    media: "阅读有关 Itek Itek 的媒体报道，观看美食评论者品尝我们的烧鸭。",
+    contact: "通过 WhatsApp 联系 Itek Itek、致电我们，或亲临吉隆坡 KL Gateway Mall。",
+    order: "您可以在线订购 Itek Itek 烧鸭菜肴，我们提供外送和自取服务。",
+  },
+  skip: "跳到正文",
+  nav: { story: "品牌故事", signatures: "招牌菜", media: "媒体报道", contact: "联系我们", order: "在线订购", language: "语言" },
+  hero: {
+    title: "人人可享的清真烧鸭",
+    body: "我们沿用超过30年的配方，全天新鲜烧制鸭肉。每一份都皮脆肉嫩。",
+    photo: "炭火上的整只烧鸭",
+    halal: "马来西亚清真认证标志",
+  },
+  signatures: "招牌菜",
+  popular: "最受欢迎",
+  dishes: [
+    { name: "烧鸭", desc: "我们将这道经典中式佳肴腌制过夜，再烧至外皮香脆。它始终是我们厨房的主角。" },
+    { name: "咖喱烧鸭", desc: "我们为这道烧鸭自制马来西亚风味咖喱酱，再加入青柠，香气清新开胃。" },
+    { name: "招牌咖喱烧鸭河粉", desc: "滑嫩的河粉搭配招牌咖喱和烧鸭。这是我们厨房为 Itek Itek 创作的组合。" },
+    { name: "小辣椒椰浆鸭配椰浆饭", desc: "我们以地道的 gulai lemak cili api（黄姜小辣椒椰浆汁）搭配烧鸭。酱汁浓郁下饭，让人忍不住添饭。" },
+  ],
+  reviews: { title: "顾客评价", stars: "五星评价", link: "在 Google 查看" },
+  story: {
+    title: "品牌故事",
+    paragraphs: [
+      "我们以 ITEK ITEK 命名，因为两个总比一个好。两只鸭子并肩同行，让我们想起家人、朋友和团队之间的相互鼓励与分担。我们把这份精神带进每一餐。",
+      "我们的愿景是打造马来西亚最值得信赖的清真烧鸭品牌。我们以地道美食、高标准，以及对顾客、团队和合作伙伴的关怀来实现这一目标。",
+    ],
+  },
+  visit: { title: "欢迎光临", whatsapp: "WhatsApp 联系", directions: "路线导航", map: "前往 KL Gateway Mall Itek Itek 的地图" },
+  media: {
+    title: "媒体报道",
+    read: "阅读原文（英文）",
+    videos: "观看食评",
+    videoLabels: ["一家人在 Itek Itek 用餐", "Jomkita 试吃 Itek Itek"],
+    press: [{ date: "2023年6月", summary: "Claudia Khaw 专访创办人 Mandy Tong。她改良了母亲巴刹摊位的烧鸭配方，让各族马来西亚人都能同桌共享。文中介绍的是我们早前位于 Damansara Jaya 的餐厅。" }],
+  },
+  contact: {
+    title: "联系我们",
+    lead: "请选择以下主题，通过 WhatsApp 给我们发送信息。",
+    visit: "到店或致电",
+    enquiries: [
+      { label: "一般咨询", message: "您好 Itek Itek，我有一个问题想咨询。" },
+      { label: "意见反馈", message: "您好 Itek Itek，我想分享一些意见。" },
+      { label: "媒体与合作", message: "您好 Itek Itek，我想洽谈媒体或合作事宜。" },
+    ],
+  },
+  order: { title: "在线订购", open: "全屏打开网店", frame: "Itek Itek 网店" },
+  footer: {
+    blurb: "我们为各族马来西亚人供应清真烧鸭，欢迎家人、朋友和同事前来同桌用餐。",
+    find: "地址",
+    directions: "查看路线",
+    hours: "营业时间",
+    certified: "Itek Itek 是清真认证餐厅。",
+  },
+  days: ["周一", "周二", "周三", "周四", "周五", "周六", "周日"],
+};
+
+export const dict: Record<Lang, Dict> = { en, ms, zh };

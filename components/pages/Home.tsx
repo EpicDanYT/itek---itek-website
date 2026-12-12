@@ -1,0 +1,91 @@
+import Image from "next/image";
+import { site, signaturePhotos, reviews } from "@/content/site";
+import { dict, href, type Lang } from "@/content/i18n";
+import Hours from "@/components/Hours";
+import HalalBadge from "@/components/HalalBadge";
+
+export default function Home({ lang }: { lang: Lang }) {
+  const t = dict[lang];
+  const order = href(lang, "/order/");
+  return (
+    <>
+      <section className="bg-green text-white">
+        <div className="container-x grid items-center gap-10 py-14 md:grid-cols-2 md:py-20">
+          <div>
+            <HalalBadge lang={lang} />
+            <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">{t.hero.title}</h1>
+            <p className="lead mt-6 max-w-lg text-white/85">{t.hero.body}</p>
+            <a href={order} className="btn-yolk mt-8">{t.nav.order}</a>
+          </div>
+          <div className="relative aspect-square overflow-hidden rounded-3xl">
+            <Image src="/food/roast-duck-charcoal.jpg" alt={t.hero.photo} fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+          </div>
+        </div>
+      </section>
+
+      <section id="signatures" className="container-x scroll-mt-28 py-20 lg:scroll-mt-20">
+        <h2 className="display text-5xl text-green sm:text-6xl">{t.signatures}</h2>
+        <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+          {t.dishes.map((dish, i) => (
+            <li key={dish.name}>
+              <div className="relative aspect-square overflow-hidden rounded-3xl">
+                <Image src={signaturePhotos[i]} alt={dish.name} fill sizes="(max-width: 640px) 100vw, 25vw" className="object-cover" />
+                {i === 0 && <span className="absolute left-3 top-3 rounded-full bg-yolk px-3 py-1 text-sm font-bold text-ink">{t.popular}</span>}
+              </div>
+              <h3 className="mt-4 text-xl font-bold">{dish.name}</h3>
+              <p className="mt-1 text-ink/70">{dish.desc}</p>
+            </li>
+          ))}
+        </ul>
+        <a href={order} className="btn-green mt-10">{t.nav.order}</a>
+      </section>
+
+      <section id="reviews" className="bg-green/5 py-20">
+        <div className="container-x">
+          <h2 className="display text-5xl text-green sm:text-6xl">{t.reviews.title}</h2>
+          <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {reviews.map((r) => (
+              <li key={r.name}>
+                <a href={site.mapsLink} target="_blank" rel="noopener noreferrer" className="block h-full rounded-3xl border-2 border-green/15 bg-white p-6 hover:border-green">
+                  <p className="text-lg tracking-widest text-yolk" role="img" aria-label={t.reviews.stars}>★★★★★</p>
+                  <blockquote lang="en" className="mt-3 text-ink/80">&ldquo;{r.text}&rdquo;</blockquote>
+                  <p className="mt-4 font-bold text-green">{r.name}</p>
+                  <p className="text-sm text-ink/60 underline underline-offset-4">{t.reviews.link}</p>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section id="story" className="scroll-mt-24 bg-green py-20 text-white lg:scroll-mt-16">
+        <div className="container-x max-w-3xl text-lg leading-relaxed text-white/90 [&_p]:mt-5">
+          <h2 className="display text-5xl sm:text-6xl">{t.story.title}</h2>
+          <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
+          {t.story.paragraphs.map((p) => <p key={p}>{p}</p>)}
+        </div>
+      </section>
+
+      <section id="visit" className="container-x grid scroll-mt-28 gap-10 py-20 md:grid-cols-2 lg:scroll-mt-20">
+        <div>
+          <h2 className="display text-5xl text-green sm:text-6xl">{t.visit.title}</h2>
+          <address className="mt-6 not-italic text-lg leading-relaxed">
+            {site.address.unit}<br />{site.address.street}<br />{site.address.city}
+          </address>
+          <Hours lang={lang} className="mt-6 text-lg" />
+          <div className="mt-8 flex flex-wrap gap-3">
+            <a href={`https://wa.me/${site.whatsapp}`} className="btn-green">{t.visit.whatsapp}</a>
+            <a href={site.mapsLink} className="btn-outline-green">{t.visit.directions}</a>
+          </div>
+        </div>
+        <iframe
+          title={t.visit.map}
+          className="aspect-[4/3] w-full rounded-3xl border-0 md:aspect-auto md:h-full md:min-h-[360px]"
+          loading="lazy"
+          referrerPolicy="no-referrer-when-downgrade"
+          src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&output=embed`}
+        />
+      </section>
+    </>
+  );
+}
