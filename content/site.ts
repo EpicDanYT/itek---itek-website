@@ -49,7 +49,7 @@ export const site = {
 export const halalNumber = "MS 1500 2 083-10/2026";
 
 export const signatures = [
-  { name: "Roasted Duck", photo: "/food/whole-duck-hanging.jpg", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
+  { name: "Roasted Duck", photo: "/food/roasted-duck-platter.jpg", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
   { name: "Roasted Duck Curry", photo: "/food/curry-roast-duck.jpg", desc: "We prepare our own Malaysian-style curry sauce for this roast duck. A measure of lime gives it a fragrant, refreshing finish." },
   { name: "Signature Curry Roast Duck Flat Rice Noodle", photo: "/food/curry-ccf.jpg", desc: "We serve silky flat rice noodles with our signature curry and roast duck. Our kitchen created this pairing for Itek Itek." },
   { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/nasi-lemak-gulai-duck.jpg", desc: "We pair our roast duck with an authentic gulai lemak cili api sauce. Its rich, savoury flavour goes well with extra rice." },

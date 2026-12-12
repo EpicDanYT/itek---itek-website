@@ -10,14 +10,14 @@ export default function Home() {
         <div className="container-x grid items-center gap-10 py-14 md:grid-cols-2 md:py-20">
           <div>
             <HalalBadge />
-            <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">Halal roast duck, for everyone.</h1>
+            <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">Halal roast duck for everyone</h1>
             <p className="lead mt-6 max-w-lg text-white/85">
               We roast our duck fresh throughout the day using a recipe more than 30 years old. Each serving brings you crisp skin and succulent meat.
             </p>
             <a href="/order/" className="btn-yolk mt-8">Order online</a>
           </div>
-          <div className="relative aspect-[554/390] overflow-hidden rounded-3xl">
-            <Image src="/food/gulai-lemak-roast-duck.jpg" alt="Whole roast duck in gulai lemak cili api sauce" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
+          <div className="relative aspect-square overflow-hidden rounded-3xl">
+            <Image src="/food/roast-duck-charcoal.jpg" alt="Whole roast duck over glowing charcoal" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
       </section>
