@@ -1,7 +1,8 @@
 import Image from "next/image";
-import { site, signatures, videos, reviews } from "@/content/site";
+import { site, signatures, reviews } from "@/content/site";
 import Hours from "@/components/Hours";
 import HalalBadge from "@/components/HalalBadge";
+import Videos from "@/components/Videos";
 
 export default function Home() {
   return (
@@ -22,7 +23,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="signatures" className="container-x scroll-mt-20 py-20">
+      <section id="signatures" className="container-x scroll-mt-28 sm:scroll-mt-20 py-20">
         <h2 className="display text-5xl text-green sm:text-6xl">Our signatures</h2>
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
           {signatures.map((dish) => (
@@ -38,16 +39,7 @@ export default function Home() {
         <a href="/order/" className="btn-green mt-10">Order online</a>
       </section>
 
-      <section className="bg-green-deep py-20 text-white">
-        <div className="container-x">
-          <h2 className="display text-center text-5xl sm:text-6xl">Watch the reviews</h2>
-          <div className="mx-auto mt-10 grid max-w-2xl gap-6 sm:grid-cols-2">
-            {videos.map((v) => (
-              <video key={v.src} src={v.src} poster={v.poster} aria-label={v.label} controls playsInline preload="none" className="aspect-[9/16] w-full rounded-3xl bg-black object-cover" />
-            ))}
-          </div>
-        </div>
-      </section>
+      <Videos />
 
       <section id="reviews" className="container-x py-20">
         <h2 className="display text-5xl text-green sm:text-6xl">What our guests say</h2>
@@ -63,7 +55,7 @@ export default function Home() {
         </ul>
       </section>
 
-      <section id="story" className="scroll-mt-16 bg-green py-20 text-white">
+      <section id="story" className="scroll-mt-24 sm:scroll-mt-16 bg-green py-20 text-white">
         <div className="container-x max-w-3xl text-lg leading-relaxed text-white/90 [&_p]:mt-5">
           <h2 className="display text-5xl sm:text-6xl">Our story</h2>
           <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
@@ -74,7 +66,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="visit" className="container-x grid scroll-mt-20 gap-10 py-20 md:grid-cols-2">
+      <section id="visit" className="container-x grid scroll-mt-28 sm:scroll-mt-20 gap-10 py-20 md:grid-cols-2">
         <div>
           <h2 className="display text-5xl text-green sm:text-6xl">Visit us</h2>
           <address className="mt-6 not-italic text-lg leading-relaxed">

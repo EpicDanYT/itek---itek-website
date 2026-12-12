@@ -69,3 +69,15 @@ export const reviews = [
   { name: "Andrew Koay", text: "Food is good as usual!" },
   { name: "Witra Widana", text: "Delicious food, clean place, Best." },
 ];
+
+// Press coverage shown on the Media page. Write summaries in your own words.
+export const press = [
+  {
+    outlet: "Vulcan Post",
+    date: "June 2023",
+    title: "In the spirit of muhibbah, she started a halal roast duck restaurant to cater to all M'sians",
+    summary:
+      "Claudia Khaw profiles founder Mandy Tong, who adapted her mother's market-stall roast duck recipe so that Malaysians of all backgrounds could eat together. The article covers our earlier restaurant in Damansara Jaya.",
+    url: "https://vulcanpost.com/831232/itek-itik-malaysia-halal-roast-duck-restaurant-petaling-jaya/",
+  },
+];
