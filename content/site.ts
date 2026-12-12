@@ -11,6 +11,7 @@ export const site = {
   phoneDisplay: "+60 12-698 7717",
   phoneE164: "+60126987717",
   whatsapp: "60126987717", // digits only, no +
+  email: "itekkita@gmail.com",
 
   address: {
     unit: "LG1.11, KL Gateway Mall",

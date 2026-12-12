@@ -16,9 +16,10 @@ const en = {
     media: "Read how a family recipe led to Itek Itek's halal roast duck, then watch food reviewers try it and see what our guests say.",
     contact: "Message Itek Itek on WhatsApp, call us or visit us at KL Gateway Mall, Kuala Lumpur.",
     order: "You can order Itek Itek roast duck dishes online. We offer delivery and pick-up.",
+    careers: "Itek Itek is always open to hiring new staff. Call or email us to ask about working at KL Gateway Mall.",
   },
   skip: "Skip to content",
-  nav: { story: "Our story", signatures: "Signatures", menu: "Menu", media: "Media", contact: "Contact us", order: "Order online", language: "Language" },
+  nav: { story: "Our story", signatures: "Signatures", menu: "Menu", media: "Media", careers: "Careers", contact: "Contact us", order: "Order online", language: "Language" },
   hero: {
     title: "Halal roast duck for everyone",
     body: "We roast our duck fresh throughout the day using a recipe more than 30 years old. Each serving brings you crisp skin and succulent meat.",
@@ -38,6 +39,7 @@ const en = {
   ],
   reviews: { title: "Customer reviews", stars: "5 out of 5 stars", link: "Google review", rating: "Rated {score} out of 5 on Google" },
   story: {
+    photo: "Inside our restaurant at KL Gateway Mall",
     title: "Our story",
     paragraphs: [
       "We named our restaurant ITEK ITEK because two are better than one. Two ducks walking side by side remind us of family, friendship and teamwork, where people encourage one another and share the load. We bring that spirit to every meal we serve.",
@@ -54,6 +56,7 @@ const en = {
     promoLabels: ["Itek Itek duck mascots, part 1", "Itek Itek duck mascots, part 2"],
     press: [{ date: "June 2023", summary: "Malay friends told founder Mandy Tong how hard they found it to get halal roast duck, so she turned to her mother's recipe from a Pudu market stall. Claudia Khaw tells the story of our earlier Damansara Jaya restaurant and its aim of bringing all Malaysians to one table." }],
   },
+  careers: { title: "Join our team", body: "We are always open to hiring new staff. If you would like to work with us, call us or send us an email.", call: "Call", email: "Email", photo: "Itek Itek staff packing meal sets" },
   contact: {
     title: "Contact us",
     lead: "Choose a topic below to send us a message on WhatsApp.",
@@ -84,9 +87,10 @@ const ms: Dict = {
     media: "Baca bagaimana resipi keluarga membawa kepada itik panggang halal Itek Itek, tonton pengulas makanan mencubanya dan lihat kata pelanggan kami.",
     contact: "Hantar mesej kepada Itek Itek di WhatsApp, hubungi kami atau kunjungi kami di KL Gateway Mall, Kuala Lumpur.",
     order: "Anda boleh memesan hidangan itik panggang Itek Itek secara dalam talian. Kami menawarkan penghantaran dan ambil sendiri.",
+    careers: "Itek Itek sentiasa mengalu-alukan pekerja baharu. Hubungi atau e-mel kami untuk bertanya tentang kerja di KL Gateway Mall.",
   },
   skip: "Langkau ke kandungan",
-  nav: { story: "Kisah kami", signatures: "Istimewa", menu: "Menu", media: "Media", contact: "Hubungi kami", order: "Pesan online", language: "Bahasa" },
+  nav: { story: "Kisah kami", signatures: "Istimewa", menu: "Menu", media: "Media", careers: "Kerjaya", contact: "Hubungi kami", order: "Pesan online", language: "Bahasa" },
   hero: {
     title: "Itik panggang halal untuk semua",
     body: "Kami memanggang itik segar sepanjang hari menggunakan resipi yang berusia lebih 30 tahun. Setiap hidangan memberikan anda kulit yang rangup dan isi yang berjus.",
@@ -106,6 +110,7 @@ const ms: Dict = {
   ],
   reviews: { title: "Ulasan pelanggan", stars: "5 daripada 5 bintang", link: "Ulasan Google", rating: "Dinilai {score} daripada 5 di Google" },
   story: {
+    photo: "Ruang dalam restoran kami di KL Gateway Mall",
     title: "Kisah kami",
     paragraphs: [
       "Kami menamakan restoran ini ITEK ITEK kerana berdua lebih baik daripada seorang. Dua ekor itik yang berjalan seiringan mengingatkan kami kepada keluarga, persahabatan dan kerja berpasukan, apabila kita saling memberi semangat dan berkongsi beban. Kami membawa semangat itu dalam setiap hidangan.",
@@ -122,6 +127,7 @@ const ms: Dict = {
     promoLabels: ["Maskot itik Itek Itek, bahagian 1", "Maskot itik Itek Itek, bahagian 2"],
     press: [{ date: "Jun 2023", summary: "Rakan-rakan Melayu memberitahu pengasas Mandy Tong betapa sukarnya mencari itik panggang halal, lalu beliau menggunakan resipi ibunya dari gerai di Pasar Pudu. Claudia Khaw menceritakan kisah restoran terdahulu kami di Damansara Jaya dan hasratnya menyatukan semua rakyat Malaysia di satu meja." }],
   },
+  careers: { title: "Sertai pasukan kami", body: "Kami sentiasa mengalu-alukan pekerja baharu. Jika anda berminat bekerja dengan kami, hubungi kami atau hantar e-mel.", call: "Telefon", email: "E-mel", photo: "Kakitangan Itek Itek menyediakan set makanan" },
   contact: {
     title: "Hubungi kami",
     lead: "Pilih topik di bawah untuk menghantar mesej kepada kami di WhatsApp.",
@@ -150,9 +156,10 @@ const zh: Dict = {
     media: "了解家传配方如何成就 Itek Itek 清真烧鸭，观看美食评论者试吃，并查看顾客评价。",
     contact: "通过 WhatsApp 联系 Itek Itek、致电我们，或亲临吉隆坡 KL Gateway Mall。",
     order: "您可以在线订购 Itek Itek 烧鸭菜肴，我们提供外送和自取服务。",
+    careers: "Itek Itek 长期招聘新员工。欢迎致电或发送电邮，了解在 KL Gateway Mall 的工作机会。",
   },
   skip: "跳到正文",
-  nav: { story: "品牌故事", signatures: "招牌菜", menu: "菜单", media: "媒体报道", contact: "联系我们", order: "在线订购", language: "语言" },
+  nav: { story: "品牌故事", signatures: "招牌菜", menu: "菜单", media: "媒体报道", careers: "招聘", contact: "联系我们", order: "在线订购", language: "语言" },
   hero: {
     title: "人人可享的清真烧鸭",
     body: "我们沿用超过30年的配方，全天新鲜烧制鸭肉。每一份都皮脆肉嫩。",
@@ -172,6 +179,7 @@ const zh: Dict = {
   ],
   reviews: { title: "顾客评价", stars: "五星评价", link: "Google 评价", rating: "Google 评分 {score}（满分 5 分）" },
   story: {
+    photo: "我们位于 KL Gateway Mall 的餐厅内部",
     title: "品牌故事",
     paragraphs: [
       "我们以 ITEK ITEK 命名，因为两个总比一个好。两只鸭子并肩同行，让我们想起家人、朋友和团队之间的相互鼓励与分担。我们把这份精神带进每一餐。",
@@ -188,6 +196,7 @@ const zh: Dict = {
     promoLabels: ["Itek Itek 鸭子吉祥物（一）", "Itek Itek 鸭子吉祥物（二）"],
     press: [{ date: "2023年6月", summary: "马来朋友告诉创办人 Mandy Tong，清真烧鸭很难找到，于是她沿用母亲在半山芭（Pudu）巴刹摊位的配方。Claudia Khaw 讲述了我们早前在 Damansara Jaya 的餐厅，以及让各族马来西亚人同桌用餐的心愿。" }],
   },
+  careers: { title: "加入我们的团队", body: "我们长期招聘新员工。如果您有兴趣与我们共事，欢迎致电或发送电子邮件给我们。", call: "电话", email: "电邮", photo: "Itek Itek 员工正在打包套餐" },
   contact: {
     title: "联系我们",
     lead: "请选择以下主题，通过 WhatsApp 给我们发送信息。",

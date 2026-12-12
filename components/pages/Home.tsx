@@ -48,10 +48,13 @@ export default function Home({ lang }: { lang: Lang }) {
       </section>
 
       <section id="story" className="scroll-mt-24 bg-green py-20 text-white lg:scroll-mt-16">
-        <div className="container-x max-w-3xl text-lg leading-relaxed text-white/90 [&_p]:mt-5">
-          <h2 className="display text-5xl sm:text-6xl">{t.story.title}</h2>
-          <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
-          {t.story.paragraphs.map((p) => <p key={p}>{p}</p>)}
+        <div className="container-x grid items-center gap-10 md:grid-cols-2">
+          <div className="text-lg leading-relaxed text-white/90 [&_p]:mt-5">
+            <h2 className="display text-5xl sm:text-6xl">{t.story.title}</h2>
+            <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
+            {t.story.paragraphs.map((p) => <p key={p}>{p}</p>)}
+          </div>
+          <Image src="/food/interior.jpg" alt={t.story.photo} width={1280} height={960} sizes="(max-width: 768px) 100vw, 50vw" className="h-auto w-full rounded-3xl" />
         </div>
       </section>
 
@@ -67,7 +70,7 @@ export default function Home({ lang }: { lang: Lang }) {
             <a href={site.mapsLink} className="btn-outline-green">{t.visit.directions}</a>
           </div>
         </div>
-        <Image src="/food/storefront.jpg" alt={t.visit.photo} width={699} height={634} sizes="(max-width: 768px) 100vw, 50vw" className="h-auto w-full self-start rounded-3xl" />
+        <Image src="/food/storefront.jpg" alt={t.visit.photo} width={1400} height={1007} sizes="(max-width: 768px) 100vw, 50vw" className="h-auto w-full self-start rounded-3xl" />
         <iframe
           title={t.visit.map}
           className="aspect-[4/3] w-full rounded-3xl border-0 md:col-span-2 md:aspect-auto md:h-[360px]"
