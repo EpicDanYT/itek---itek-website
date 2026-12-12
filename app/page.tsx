@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { site, signatures, videos } from "@/content/site";
+import { site, signatures, videos, reviews } from "@/content/site";
 import Hours from "@/components/Hours";
 import HalalBadge from "@/components/HalalBadge";
 
@@ -49,14 +49,29 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="story" className="scroll-mt-16 bg-yolk py-20">
-        <div className="container-x max-w-3xl text-lg leading-relaxed text-ink/85 [&_p]:mt-5">
-          <h2 className="display text-5xl text-green-deep sm:text-6xl">Our story</h2>
+      <section id="reviews" className="container-x py-20">
+        <h2 className="display text-5xl text-green sm:text-6xl">What customers say</h2>
+        <ul className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {reviews.map((r) => (
+            <li key={r.name} className="rounded-3xl border-2 border-green/15 bg-white p-6">
+              <p className="text-lg tracking-widest text-yolk" role="img" aria-label="5 out of 5 stars">★★★★★</p>
+              <blockquote className="mt-3 text-ink/80">&ldquo;{r.text}&rdquo;</blockquote>
+              <p className="mt-4 font-bold text-green">{r.name}</p>
+              <p className="text-sm text-ink/60">Google review{r.note ? `, ${r.note}` : ""}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section id="story" className="scroll-mt-16 bg-green py-20 text-white">
+        <div className="container-x max-w-3xl text-lg leading-relaxed text-white/90 [&_p]:mt-5">
+          <h2 className="display text-5xl sm:text-6xl">Our story</h2>
+          <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
           <p>Many people ask us, why is our brand called ITEK ITEK?</p>
           <p>The answer is simple. ITEK ITEK is built on the belief that 2 are better than 1.</p>
           <p>The name &ldquo;ITEK ITEK&rdquo; represents two ducks walking side by side. It symbolizes togetherness, family, friendship, teamwork, partnership, and community. In life, none of us are meant to walk alone.</p>
           <p>When one is tired, the other encourages.<br />When one is weak, the other supports.<br />When life gets heavy, we carry it together.</p>
-          <p className="display text-4xl text-green-deep">&ldquo;Two Are Better Than One.&rdquo;</p>
+          <p className="display text-4xl text-yolk">&ldquo;Two Are Better Than One.&rdquo;</p>
           <p>At ITEK ITEK, we believe food is more than just eating. Food brings people together. It creates conversations, strengthens relationships, and creates memories around the dining table.</p>
           <p>Our vision is to build Malaysia&apos;s most trusted halal roast duck brand, bringing people together through authentic food, strong values, and meaningful experiences.</p>
           <p>Our mission is to serve great halal roast duck, build a culture of teamwork and excellence, and create a business that benefits our customers, team members, partners, and future generations.</p>

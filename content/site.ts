@@ -59,3 +59,13 @@ export const videos = [
   { src: "/videos/review-family.mp4", poster: "/videos/review-family.jpg", label: "A family meal at Itek Itek" },
   { src: "/videos/review-jomkita.mp4", poster: "/videos/review-jomkita.jpg", label: "Jomkita tries Itek Itek" },
 ];
+
+// Excerpts copied word for word from Itek Itek's Google reviews.
+export const reviews = [
+  { name: "Ahmad Azrai Ab Halim", text: "An absolute gem of a find! Food is sedap, it's very reasonably priced, and the variety is amazing." },
+  { name: "Jessie Chan", text: "The FOOD is fantastic!" },
+  { name: "SimRan Bhatt", text: "Love the restaurant atmosphere, the food was delicious and great hospitality." },
+  { name: "Mohd Azizuddin Azree", text: "Neat packaging, large portions, all orders were correct, duck was tender, overall everything was delicious.", note: "translated from Malay" },
+  { name: "Carmen Nomad Life", text: "Delicious and affordable food!! I had chicken with rice. I can 100% recommend it.", note: "translated from German" },
+  { name: "Witra Widana", text: "Delicious food, clean place, Best.", note: "translated from Indonesian" },
+];
