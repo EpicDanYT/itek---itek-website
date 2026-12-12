@@ -1,5 +1,6 @@
 import Videos from "@/components/Videos";
-import { press } from "@/content/site";
+import Reviews from "@/components/Reviews";
+import { press, videos, promos } from "@/content/site";
 import { dict, type Lang } from "@/content/i18n";
 
 export default function Media({ lang }: { lang: Lang }) {
@@ -19,7 +20,9 @@ export default function Media({ lang }: { lang: Lang }) {
           ))}
         </ul>
       </section>
-      <Videos lang={lang} />
+      <Videos title={t.videos} items={videos} labels={t.videoLabels} className="bg-green-deep text-white" />
+      <Reviews lang={lang} />
+      <Videos title={t.promos} items={promos} labels={t.promoLabels} className="bg-green text-white" />
     </>
   );
 }

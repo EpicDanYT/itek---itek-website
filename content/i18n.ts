@@ -46,7 +46,9 @@ const en = {
     title: "In the media",
     read: "Read the article",
     videos: "Watch the reviews",
-    videoLabels: ["A family meal at Itek Itek", "Jomkita tries Itek Itek"],
+    videoLabels: ["A family meal at Itek Itek", "Jomkita tries Itek Itek", "A tasting at KL Gateway Mall", "A visit and Wednesday offer"],
+    promos: "Our videos",
+    promoLabels: ["Itek Itek duck mascots, part 1", "Itek Itek duck mascots, part 2"],
     press: [{ date: "June 2023", summary: "Claudia Khaw profiles founder Mandy Tong, who adapted her mother's market-stall roast duck recipe so that Malaysians of all backgrounds could eat together. The article covers our earlier restaurant in Damansara Jaya." }],
   },
   contact: {
@@ -109,7 +111,9 @@ const ms: Dict = {
     title: "Liputan media",
     read: "Baca artikel (Bahasa Inggeris)",
     videos: "Tonton ulasan",
-    videoLabels: ["Santapan keluarga di Itek Itek", "Jomkita mencuba Itek Itek"],
+    videoLabels: ["Santapan keluarga di Itek Itek", "Jomkita mencuba Itek Itek", "Sesi mencuba di KL Gateway Mall", "Lawatan dan promosi hari Rabu"],
+    promos: "Video kami",
+    promoLabels: ["Maskot itik Itek Itek, bahagian 1", "Maskot itik Itek Itek, bahagian 2"],
     press: [{ date: "Jun 2023", summary: "Claudia Khaw menulis tentang pengasas Mandy Tong, yang menyesuaikan resipi itik panggang gerai ibunya supaya rakyat Malaysia daripada semua latar belakang dapat makan bersama. Artikel ini mengenai restoran terdahulu kami di Damansara Jaya." }],
   },
   contact: {
@@ -170,7 +174,9 @@ const zh: Dict = {
     title: "媒体报道",
     read: "阅读原文（英文）",
     videos: "观看食评",
-    videoLabels: ["一家人在 Itek Itek 用餐", "Jomkita 试吃 Itek Itek"],
+    videoLabels: ["一家人在 Itek Itek 用餐", "Jomkita 试吃 Itek Itek", "KL Gateway Mall 试吃", "到访与星期三优惠"],
+    promos: "品牌视频",
+    promoLabels: ["Itek Itek 鸭子吉祥物（一）", "Itek Itek 鸭子吉祥物（二）"],
     press: [{ date: "2023年6月", summary: "Claudia Khaw 专访创办人 Mandy Tong。她改良了母亲巴刹摊位的烧鸭配方，让各族马来西亚人都能同桌共享。文中介绍的是我们早前位于 Damansara Jaya 的餐厅。" }],
   },
   contact: {

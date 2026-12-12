@@ -53,9 +53,18 @@ export const signaturePhotos = [
   "/food/nasi-lemak-gulai-duck.jpg",
 ];
 
+// Food reviewers. Labels are in content/i18n.ts, in the same order.
 export const videos = [
-  { src: "/videos/review-family.mp4", poster: "/videos/review-family.jpg", label: "A family meal at Itek Itek" },
-  { src: "/videos/review-jomkita.mp4", poster: "/videos/review-jomkita.jpg", label: "Jomkita tries Itek Itek" },
+  { src: "/videos/review-family.mp4", poster: "/videos/review-family.jpg" },
+  { src: "/videos/review-jomkita.mp4", poster: "/videos/review-jomkita.jpg" },
+  { src: "/videos/review-tasting.mp4", poster: "/videos/review-tasting.jpg" },
+  { src: "/videos/review-promo.mp4", poster: "/videos/review-promo.jpg" },
+];
+
+// The restaurant's own promotional clips.
+export const promos = [
+  { src: "/videos/promo-ducks-1.mp4", poster: "/videos/promo-ducks-1.jpg" },
+  { src: "/videos/promo-ducks-2.mp4", poster: "/videos/promo-ducks-2.jpg" },
 ];
 
 // Excerpts copied word for word from Itek Itek's Google reviews.
