@@ -3,7 +3,7 @@ import { site, signaturePhotos, googleRating, menuPdf, bento } from "@/content/s
 import { dict, href, type Lang } from "@/content/i18n";
 import Hours from "@/components/Hours";
 import HalalBadge from "@/components/HalalBadge";
-import Embers from "@/components/Embers";
+import Fire from "@/components/Fire";
 
 export default function Home({ lang }: { lang: Lang }) {
   const t = dict[lang];
@@ -24,7 +24,7 @@ export default function Home({ lang }: { lang: Lang }) {
           </div>
           <div className="relative aspect-square overflow-hidden rounded-3xl">
             <Image src="/food/roast-duck-charcoal.jpg" alt={t.hero.photo} fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
-            <Embers />
+            <Fire />
           </div>
         </div>
       </section>
