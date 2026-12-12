@@ -3,7 +3,7 @@ import { site } from "@/content/site";
 
 export const metadata: Metadata = {
   title: "Order online",
-  description: "Order your Itek Itek roast duck favourites online for delivery or pick up.",
+  description: "You can order Itek Itek roast duck dishes online. We offer delivery and pick-up.",
 };
 
 export default function Order() {

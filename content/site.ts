@@ -9,7 +9,7 @@ export const site = {
   tagline: "Let's take a quack!",
   descriptor: "Halal roast duck, Malaysian Chinese kitchen",
   description:
-    "Itek Itek is a halal-certified roast duck restaurant at KL Gateway Mall, Kuala Lumpur. Order our signature roast duck dishes online.",
+    "Itek Itek serves halal-certified roast duck at KL Gateway Mall, Kuala Lumpur. You can order our signature dishes online.",
 
   phoneDisplay: "+60 12-698 7717",
   phoneE164: "+60126987717",
@@ -49,10 +49,10 @@ export const site = {
 export const halalNumber = "MS 1500 2 083-10/2026";
 
 export const signatures = [
-  { name: "Roasted Duck", photo: "/food/whole-duck-hanging.jpg", desc: "Our house speciality: a Chinese classic, marinated overnight and roasted until the skin is crisp." },
-  { name: "Roasted Duck Curry", photo: "/food/curry-duck-bowl.jpg", desc: "Roast duck in our own Malaysian-style curry, fragrant and refreshing with a gentle note of lime." },
-  { name: "Signature Curry Roast Duck Flat Rice Noodle", photo: "/food/curry-ccf.jpg", desc: "Silky flat rice noodles with our signature curry and roast duck, a pairing unique to Itek Itek." },
-  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/gulai-itik-rice.jpg", desc: "Roast duck in authentic gulai lemak cili api, rich in flavour and made for rice." },
+  { name: "Roasted Duck", photo: "/food/whole-duck-hanging.jpg", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
+  { name: "Roasted Duck Curry", photo: "/food/curry-duck-bowl.jpg", desc: "We prepare our own Malaysian-style curry sauce for this roast duck. A measure of lime gives it a fragrant, refreshing finish." },
+  { name: "Signature Curry Roast Duck Flat Rice Noodle", photo: "/food/curry-ccf.jpg", desc: "We serve silky flat rice noodles with our signature curry and roast duck. Our kitchen created this pairing for Itek Itek." },
+  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/gulai-itik-rice.jpg", desc: "We pair our roast duck with an authentic gulai lemak cili api sauce. Its rich, savoury flavour goes well with extra rice." },
 ];
 
 export const videos = [

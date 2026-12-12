@@ -12,7 +12,7 @@ export default function Home() {
             <HalalBadge />
             <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">Halal roast duck, for everyone.</h1>
             <p className="lead mt-6 max-w-lg text-white/85">
-              Crisp skin and succulent meat, roasted fresh throughout the day using a recipe refined over more than 30 years.
+              We roast our duck fresh throughout the day using a recipe more than 30 years old. Each serving brings you crisp skin and succulent meat.
             </p>
             <a href="/order/" className="btn-yolk mt-8">Order online</a>
           </div>
@@ -40,7 +40,7 @@ export default function Home() {
 
       <section className="bg-green-deep py-20 text-white">
         <div className="container-x">
-          <h2 className="display text-center text-5xl sm:text-6xl">As featured by food reviewers</h2>
+          <h2 className="display text-center text-5xl sm:text-6xl">Watch the reviews</h2>
           <div className="mx-auto mt-10 grid max-w-2xl gap-6 sm:grid-cols-2">
             {videos.map((v) => (
               <video key={v.src} src={v.src} poster={v.poster} aria-label={v.label} controls playsInline preload="none" className="aspect-[9/16] w-full rounded-3xl bg-black object-cover" />
@@ -67,15 +67,10 @@ export default function Home() {
         <div className="container-x max-w-3xl text-lg leading-relaxed text-white/90 [&_p]:mt-5">
           <h2 className="display text-5xl sm:text-6xl">Our story</h2>
           <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
-          <p>People often ask why our brand is called ITEK ITEK.</p>
-          <p>The answer is simple: we built ITEK ITEK on the belief that two are better than one.</p>
-          <p>The name &ldquo;ITEK ITEK&rdquo; represents two ducks walking side by side. It symbolizes togetherness, family, friendship, teamwork, partnership, and community. In life, none of us is meant to walk alone.</p>
-          <p>When one is tired, the other encourages.<br />When one is weak, the other supports.<br />When life gets heavy, we carry it together.</p>
-          <p className="display text-4xl text-yolk">&ldquo;Two Are Better Than One.&rdquo;</p>
-          <p>At ITEK ITEK, we believe food is about more than eating. It brings people together, sparks conversation, strengthens relationships, and creates memories around the table.</p>
-          <p>Our vision is to build Malaysia&apos;s most trusted halal roast duck brand, bringing people together through authentic food, strong values, and meaningful experiences.</p>
-          <p>Our mission is to serve exceptional halal roast duck, build a culture of teamwork and excellence, and create a business that benefits our customers, team members, partners, and future generations.</p>
-          <p className="font-semibold">Because at ITEK ITEK, food is meant to be shared, and everything is better together.</p>
+          <p>People often ask why we call our brand ITEK ITEK. We chose the name because we believe two are better than one. It describes two ducks walking side by side and reflects the family, friendship, teamwork, partnership and community that we value.</p>
+          <p>Nobody needs to go through life alone. A good companion offers encouragement during tiring periods, gives support in moments of weakness and helps carry heavier responsibilities. We want ITEK ITEK to show that spirit in the way we work and serve.</p>
+          <p>We also see food as a way to bring people together. A shared meal gives families and friends time to talk, strengthen their relationships and create memories around the table.</p>
+          <p>Our vision is to build Malaysia&apos;s most trusted halal roast duck brand through authentic food, strong values and meaningful experiences. Our mission is to serve excellent halal roast duck, build a culture of teamwork and high standards, and create a business that benefits our customers, team members, partners and future generations.</p>
         </div>
       </section>
 
