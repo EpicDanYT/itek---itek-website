@@ -1,11 +1,11 @@
 # Itek Itek — website
 
-Static Next.js site. No database, no CMS: content lives in two files.
+Static Next.js site. No database, no CMS: content lives in one file.
 
 ## Edit content
 - `content/site.ts` — name, phone, WhatsApp, address, opening hours, social links
-- `content/menu.ts` — every menu item and price (RM)
-- Photos: replace the `<Placeholder label="..." />` components with `<Image src="/photos/xxx.jpg" ... />` and drop files into `public/photos/`
+- `content/site.ts` also lists the signature dishes and videos
+- Photos: drop files into `public/food/`
 
 ## Run locally
     npm install

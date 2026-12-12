@@ -9,7 +9,7 @@ export const site = {
   tagline: "Let's take a quack!",
   descriptor: "Halal roast duck, Malaysian Chinese kitchen",
   description:
-    "Itek Itek is a halal-certified roast duck restaurant at KL Gateway Mall, Kuala Lumpur. Signature roast duck, curry roast duck, Hainan kampung chicken, wanton mee and nasi lemak, made for every Malaysian family.",
+    "Itek Itek is a halal-certified roast duck restaurant at KL Gateway Mall, Kuala Lumpur. Order our signature roast duck dishes online.",
 
   phoneDisplay: "+60 12-698 7717",
   phoneE164: "+60126987717",
@@ -42,43 +42,20 @@ export const site = {
     facebook: "https://www.facebook.com/itekduck",
   },
 
-  // Set once you have a domain, e.g. "https://itekitek.com"
-  url: "",
-
   // Online ordering (Oddle)
   orderUrl: "https://itekitek.oddle.me/en_MY",
-
-  // Downloadable PDF menu
-  menuPdf: "/menu/itek-itek-menu.pdf",
-
-  // Optional: paste a Web3Forms access key (free, 2 min at web3forms.com)
-  // to make the feedback and takeaway forms send real emails.
-  formAccessKey: "",
 } as const;
 
-// Mascot poses extracted from the brand pack.
-export const mascot = {
-  highFive: "/mascot/high-five.png",
-  duo: "/mascot/duo.png",
-  banner: "/mascot/banner.png",
-  paddling: "/mascot/paddling.png",
-};
+export const halalNumber = "MS 1500 2 083-10/2026";
 
-// Real food photography, used on the home page poster and hero.
-export const food = {
-  hero: "/food/whole-duck-hanging.jpg",
-  curryDuckBowl: "/food/curry-duck-bowl.jpg",
-  curryDuckPour: "/food/curry-duck-pour.jpg",
-  teochewDuckSliced: "/food/teochew-duck-sliced.jpg",
-  teochewDuckWhole: "/food/teochew-duck-whole.jpg",
-  valueSetC: "/food/value-set-c.jpg",
-  curryCcf: "/food/curry-ccf.jpg",
-  gulaiItikRice: "/food/gulai-itik-rice.jpg",
-};
+export const signatures = [
+  { name: "Roasted Duck", photo: "/food/whole-duck-hanging.jpg", desc: "Marinated overnight, roasted till the skin crackles. The dish Itek Itek is built on." },
+  { name: "Roasted Duck Curry", photo: "/food/curry-duck-bowl.jpg", desc: "Our roast duck finished in a thick, fragrant curry. Only here." },
+  { name: "Signature Curry Chee Cheong Fun", photo: "/food/curry-ccf.jpg", desc: "Silky rice rolls under curry, topped with roast duck. A KL fusion original." },
+  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", photo: "/food/gulai-itik-rice.jpg", desc: "Authentic gulai lemak cili api with Roast Duck is a perfect combination." },
+];
 
-export const fullAddress = [
-  site.address.unit,
-  site.address.street,
-  site.address.city,
-  site.address.country,
-].join(", ");
+export const videos = [
+  { src: "/videos/review-family.mp4", poster: "/videos/review-family.jpg", label: "A family meal at Itek Itek" },
+  { src: "/videos/review-jomkita.mp4", poster: "/videos/review-jomkita.jpg", label: "Jomkita tries Itek Itek" },
+];

@@ -1,7 +1,7 @@
 import Image from "next/image";
-import Link from "next/link";
 import { site } from "@/content/site";
 import Hours from "./Hours";
+import HalalBadge from "./HalalBadge";
 
 export default function Footer() {
   return (
@@ -10,6 +10,7 @@ export default function Footer() {
         <div>
           <Image src="/brand/logo-horizontal-white.png" alt="Itek Itek" width={180} height={62} className="h-14 w-auto" />
           <p className="mt-4 max-w-xs text-white/75">Halal roast duck for every Malaysian. All meals are better shared. Two are better than one.</p>
+          <HalalBadge className="mt-5" />
           <div className="mt-5 flex gap-4 text-sm font-semibold">
             <a href={site.social.instagram} className="underline-offset-4 hover:underline">Instagram</a>
             <a href={site.social.facebook} className="underline-offset-4 hover:underline">Facebook</a>
@@ -31,7 +32,6 @@ export default function Footer() {
       <div className="border-t border-white/10">
         <div className="container-x flex flex-col gap-2 py-5 text-xs text-white/55 sm:flex-row sm:justify-between">
           <span>© {new Date().getFullYear()} {site.legalName}. {site.name} is a halal-certified restaurant.</span>
-          <nav className="flex gap-4"><Link href="/menu/">Menu</Link><Link href="/about/">Our story</Link><Link href="/contact/">Contact</Link></nav>
         </div>
       </div>
     </footer>

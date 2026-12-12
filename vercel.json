@@ -1,1 +1,11 @@
-{ "framework": "nextjs" }
+{
+  "framework": "nextjs",
+  "redirects": [
+    { "source": "/(menu|about|contact)", "destination": "/", "permanent": false },
+    { "source": "/(menu|about|contact)/", "destination": "/", "permanent": false },
+    { "source": "/(book|feedback)", "destination": "/", "permanent": false },
+    { "source": "/(book|feedback)/", "destination": "/", "permanent": false },
+    { "source": "/takeaway", "destination": "/order/", "permanent": false },
+    { "source": "/takeaway/", "destination": "/order/", "permanent": false }
+  ]
+}

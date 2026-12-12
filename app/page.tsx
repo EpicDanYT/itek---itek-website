@@ -1,136 +1,70 @@
 import Image from "next/image";
-import Link from "next/link";
-import { site, mascot } from "@/content/site";
-import { signatures } from "@/content/menu";
-import Placeholder from "@/components/Placeholder";
-import { food } from "@/content/site";
+import { site, signatures, videos } from "@/content/site";
 import Hours from "@/components/Hours";
-
-const closes = Array.from(new Set(site.hours.map((h) => h.close)));
-const openLine = closes.length === 1 ? `Open daily until ${closes[0]}` : "Open daily";
+import HalalBadge from "@/components/HalalBadge";
 
 export default function Home() {
   return (
     <>
-      {/* Hero */}
-      <section className="relative overflow-x-clip bg-green text-white">
-        <div className="container-x relative grid min-h-[78vh] items-center gap-10 py-16 md:grid-cols-[1.15fr_0.85fr] md:py-20">
+      <section className="bg-green text-white">
+        <div className="container-x grid items-center gap-10 py-14 md:grid-cols-2 md:py-20">
           <div>
-            <p className="text-base font-semibold text-yolk sm:text-lg">Halal-certified · KL Gateway Mall</p>
-            <h1 className="display mt-4 text-[17vw] sm:text-7xl md:text-[5.6rem] lg:text-[6.6rem]">
-              Halal roast duck,<br />for everyone.
-            </h1>
+            <HalalBadge />
+            <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">Halal roast duck, for everyone.</h1>
             <p className="lead mt-6 max-w-lg text-white/85">
               Crispy skin, juicy meat, roasted fresh through the day from a 1983 recipe.
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href={site.orderUrl} className="btn-yolk">Order online</a>
-              <Link href="/menu/" className="btn-outline-white">See the menu</Link>
-            </div>
-            <p className="mt-6 text-sm text-white/70">{openLine} · <a href={site.mapsLink} className="underline underline-offset-4 hover:text-yolk">Get directions</a></p>
+            <a href="/order/" className="btn-yolk mt-8">Order online</a>
           </div>
-          <div className="relative">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-[2rem] border-2 border-white/20 bg-green-deep">
-              <Image src={food.hero} alt="Whole roast duck at Itek Itek" fill priority sizes="(max-width: 768px) 100vw, 45vw" className="object-cover" />
-            </div>
+          <div className="relative aspect-[554/390] overflow-hidden rounded-3xl">
+            <Image src="/food/roast-duck-platter.jpg" alt="Whole roast duck on a platter" fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
           </div>
         </div>
       </section>
 
-      {/* Signatures */}
-      <section className="container-x py-20">
-        <div className="flex items-end justify-between gap-6">
-          <h2 className="display text-5xl text-green sm:text-6xl">What to order</h2>
-          <Link href="/menu/" className="hidden font-semibold text-green underline-offset-4 hover:underline sm:block">Full menu</Link>
-        </div>
+      <section id="signatures" className="container-x scroll-mt-20 py-20">
+        <h2 className="display text-5xl text-green sm:text-6xl">What to order</h2>
         <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
-          {signatures.map((sig) => {
-            const photo = {
-              "Roasted Duck": food.hero,
-              "Roasted Duck Curry": food.curryDuckBowl,
-              "Signature Curry Chee Cheong Fun": food.curryCcf,
-              "Nasi Lemak Itik Gulai Lemak Cili Api": food.gulaiItikRice,
-            }[sig.name];
-            return (
-              <li key={sig.name}>
-                {photo ? (
-                  <div className="relative aspect-square overflow-hidden rounded-3xl">
-                    <Image src={photo} alt={sig.name} fill sizes="(max-width: 640px) 50vw, 25vw" className="object-cover" />
-                  </div>
-                ) : (
-                  <Placeholder label={sig.name} className="aspect-square rounded-3xl" />
-                )}
-                <h3 className="mt-4 text-xl font-bold">{sig.name}</h3>
-                <p className="mt-1 text-ink/70">{sig.desc}</p>
-                <p className="mt-2 font-semibold text-green">{sig.price}</p>
-              </li>
-            );
-          })}
+          {signatures.map((dish) => (
+            <li key={dish.name}>
+              <div className="relative aspect-square overflow-hidden rounded-3xl">
+                <Image src={dish.photo} alt={dish.name} fill sizes="(max-width: 640px) 100vw, 25vw" className="object-cover" />
+              </div>
+              <h3 className="mt-4 text-xl font-bold">{dish.name}</h3>
+              <p className="mt-1 text-ink/70">{dish.desc}</p>
+            </li>
+          ))}
         </ul>
-        <Link href="/menu/" className="btn-outline-green mt-10 sm:hidden">Full menu</Link>
+        <a href="/order/" className="btn-green mt-10">Order online</a>
       </section>
 
-      {/* Poster: dense food-forward band, mimics a printed menu poster */}
-      <section className="bg-green-deep py-16 text-white sm:py-20">
+      <section className="bg-green-deep py-20 text-white">
         <div className="container-x">
-          <p className="text-sm font-bold uppercase tracking-widest text-yolk">Today's spread</p>
-          <h2 className="display mt-2 text-5xl sm:text-6xl">Everything worth ordering.</h2>
-          <div className="mt-10 grid gap-4 sm:grid-cols-2">
-            <div className="relative aspect-[4/5] overflow-hidden rounded-3xl sm:row-span-2 sm:aspect-auto">
-              <Image src={food.hero} alt="Whole roast duck" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent p-6 pt-24">
-                <p className="text-sm font-bold uppercase tracking-widest text-yolk">Most talked about</p>
-                <p className="text-2xl font-bold">Roasted Duck</p>
-                <p className="text-white/80">from RM24</p>
-              </div>
-            </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-              <Image src={food.curryDuckBowl} alt="Roasted duck curry" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                <p className="text-xl font-bold">Roasted Duck Curry</p>
-                <p className="text-white/80">from RM28</p>
-              </div>
-            </div>
-            <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-              <Image src={food.curryCcf} alt="Signature Curry Chee Cheong Fun" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                <p className="text-xl font-bold">Signature Curry Chee Cheong Fun</p>
-                <p className="text-white/80">RM18.80</p>
-              </div>
-            </div>
-          </div>
-          <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/menu/" className="btn-yolk">See the full menu</Link>
-            <a href={site.orderUrl} className="btn-outline-white">Order online</a>
+          <h2 className="display text-center text-5xl sm:text-6xl">Tried and tasted</h2>
+          <div className="mx-auto mt-10 grid max-w-2xl gap-6 sm:grid-cols-2">
+            {videos.map((v) => (
+              <video key={v.src} src={v.src} poster={v.poster} aria-label={v.label} controls playsInline preload="none" className="aspect-[9/16] w-full rounded-3xl bg-black object-cover" />
+            ))}
           </div>
         </div>
       </section>
 
-      {/* Brand story band */}
-      <section className="overflow-x-clip bg-yolk">
-        <div className="container-x relative grid gap-10 py-20 md:grid-cols-2 md:items-center">
-          <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
-            <Image src={food.gulaiItikRice} alt="Nasi Lemak Itik Gulai Lemak Cili Api" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
-          </div>
-          <div className="relative pb-16 sm:pb-0">
-            <Image
-              src={mascot.duo}
-              alt=""
-              width={700}
-              height={465}
-              className="pointer-events-none absolute -bottom-4 right-0 hidden h-20 w-auto sm:-bottom-10 sm:h-24 lg:block"
-            />
-            <h2 className="display text-5xl text-green-deep sm:text-6xl">Two ducks. One table. Many stories.</h2>
-            <p className="mt-6 text-lg leading-relaxed text-ink/80">
-              Don't journey alone. Don't celebrate alone. And definitely don't makan alone. Share a duck, share a table, share a moment, because two are better than one.
-            </p>
-            <Link href="/about/" className="btn-green mt-8">Read our story</Link>
-          </div>
+      <section id="story" className="scroll-mt-16 bg-yolk py-20">
+        <div className="container-x max-w-3xl text-lg leading-relaxed text-ink/85 [&_p]:mt-5">
+          <h2 className="display text-5xl text-green-deep sm:text-6xl">Our story</h2>
+          <p>Many people ask us, why is our brand called ITEK ITEK?</p>
+          <p>The answer is simple. ITEK ITEK is built on the belief that 2 are better than 1.</p>
+          <p>The name &ldquo;ITEK ITEK&rdquo; represents two ducks walking side by side. It symbolizes togetherness, family, friendship, teamwork, partnership, and community. In life, none of us are meant to walk alone.</p>
+          <p>When one is tired, the other encourages.<br />When one is weak, the other supports.<br />When life gets heavy, we carry it together.</p>
+          <p className="display text-4xl text-green-deep">&ldquo;Two Are Better Than One.&rdquo;</p>
+          <p>At ITEK ITEK, we believe food is more than just eating. Food brings people together. It creates conversations, strengthens relationships, and creates memories around the dining table.</p>
+          <p>Our vision is to build Malaysia&apos;s most trusted halal roast duck brand, bringing people together through authentic food, strong values, and meaningful experiences.</p>
+          <p>Our mission is to serve great halal roast duck, build a culture of teamwork and excellence, and create a business that benefits our customers, team members, partners, and future generations.</p>
+          <p className="font-semibold">Because at ITEK ITEK, food is meant to be shared, and everything is better together.</p>
         </div>
       </section>
 
-      {/* Visit */}
-      <section className="container-x grid gap-10 py-20 md:grid-cols-2">
+      <section id="visit" className="container-x grid scroll-mt-20 gap-10 py-20 md:grid-cols-2">
         <div>
           <h2 className="display text-5xl text-green sm:text-6xl">Come by</h2>
           <address className="mt-6 not-italic text-lg leading-relaxed">
@@ -139,7 +73,6 @@ export default function Home() {
           <Hours className="mt-6 text-lg" />
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={`https://wa.me/${site.whatsapp}`} className="btn-green">WhatsApp us</a>
-            <Link href="/book/" className="btn-outline-green">Book a table</Link>
             <a href={site.mapsLink} className="btn-outline-green">Directions</a>
           </div>
         </div>
