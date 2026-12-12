@@ -32,10 +32,44 @@ const en = {
   popular: "Most popular",
   fullMenu: "View full menu (PDF)",
   dishes: [
-    { name: "Roasted Duck", desc: "We marinate this Chinese classic overnight and roast it until the skin turns crisp. It remains the centre of our kitchen." },
-    { name: "Roasted Duck Curry", desc: "We prepare our own Malaysian-style curry sauce for this roast duck. A measure of lime gives it a fragrant, refreshing finish." },
-    { name: "Signature Curry Roast Duck Flat Rice Noodle", desc: "We serve silky flat rice noodles with our signature curry and roast duck. Our kitchen created this pairing for Itek Itek." },
-    { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "We pair our roast duck with an authentic gulai lemak cili api sauce. Its rich, savoury flavour goes well with extra rice." },
+    {
+      name: "Roasted Duck",
+      headline: "Over 30 Years of Heritage, Perfected in Every Bite.",
+      paragraphs: [
+        "Crafted from a treasured recipe passed down for over 30 years, our signature duck is carefully marinated for 24 hours, allowing the flavours to penetrate deep into the meat. Each duck undergoes a meticulous skin-drying process before being freshly roasted daily to achieve its beautiful golden-brown, crispy skin.",
+        "With every bite, discover the irresistible contrast of crispy skin, tender juicy meat and rich, aromatic flavours.",
+        "More than just a roast duck, it is a taste of tradition, dedication and love — best enjoyed together with the people who matter most",
+      ],
+    },
+    {
+      name: "Roasted Duck Curry",
+      headline: "An Unexpected Combination, An Unforgettable Taste.",
+      paragraphs: [
+        "A rare and innovative creation that brings together authentic Chinese roast duck and the vibrant flavours of Malaysian curry.",
+        "Our specially developed homemade curry recipe is carefully crafted to complement the rich, savoury flavours of our signature roast duck. Every spice and ingredient is thoughtfully balanced, finished with a refreshing touch of lime.",
+        "From the very first bite, the succulent roast duck and aromatic curry awaken your palate, refresh your taste buds and stimulate your appetite, leaving you craving another mouthful.",
+        "A truly distinctive creation by ITEK ITEK — a combination you never knew you needed until you tasted it.",
+      ],
+    },
+    {
+      name: "Signature Curry Roast Duck Flat Rice Noodle",
+      headline: "A Bowl of Comfort with an Extraordinary Twist.",
+      paragraphs: [
+        "Inspired by our signature roast duck curry, we bring together silky-smooth flat rice noodle, succulent roast duck and our specially crafted aromatic curry.",
+        "The soft, delicate rice noodles absorb the richness of the curry, while every slice of roast duck adds a burst of savoury goodness. Finished with crispy golden toppings, every mouthful delivers a delightful balance of flavours and textures.",
+        "Familiar yet extraordinary, comforting yet exciting — a delicious innovation that brings the best of Chinese and Malaysian flavours into one satisfying bowl.",
+      ],
+    },
+    {
+      name: "Nasi Lemak Itik Gulai Lemak Cili Api",
+      headline: "A Recipe from Nenek, Reimagined for Generations.",
+      paragraphs: [
+        "Behind this extraordinary dish lies a treasured traditional gulai lemak cili api recipe dating back to the 1950s, generously shared with us by a nenek.",
+        "Inspired by its authentic flavours, our founder envisioned pairing this traditional Malay recipe with our signature Chinese roast duck. The result was a surprisingly harmonious combination that celebrates the richness of Malaysia's diverse culinary heritage.",
+        "The creamy coconut milk, fiery bird's eye chillies and savoury roast duck create an irresistible explosion of flavours. Paired with fragrant nasi lemak, crispy anchovies, peanuts, egg, cucumber and sambal, every bite is rich, comforting and deeply satisfying.",
+        "Two culinary traditions, one extraordinary dish — a true expression of ITEK ITEK's belief that Two Are Better Than One.",
+      ],
+    },
   ],
   reviews: { title: "Customer reviews", stars: "5 out of 5 stars", link: "Google review", rating: "Rated {score} out of 5 on Google" },
   story: {
@@ -104,10 +138,44 @@ const ms: Dict = {
   popular: "Paling popular",
   fullMenu: "Lihat menu penuh (PDF, Inggeris dan Cina)",
   dishes: [
-    { name: "Itik Panggang", desc: "Kami memerap hidangan klasik Cina ini semalaman dan memanggangnya sehingga kulitnya rangup. Ia kekal sebagai tunjang dapur kami." },
-    { name: "Kari Itik Panggang", desc: "Kami memasak sendiri kuah kari gaya Malaysia untuk itik panggang ini. Sedikit limau nipis memberikan rasa yang wangi dan menyegarkan." },
-    { name: "Mi Beras Leper Kari Itik Panggang Istimewa", desc: "Kami menghidangkan mi beras leper yang lembut bersama kari istimewa dan itik panggang. Dapur kami mencipta gandingan ini khas untuk Itek Itek." },
-    { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "Kami menggandingkan itik panggang dengan kuah gulai lemak cili api yang asli. Rasanya yang pekat dan berlemak membuat anda mahu tambah nasi." },
+    {
+      name: "Itik Panggang",
+      headline: "Warisan Lebih 30 Tahun, Disempurnakan dalam Setiap Gigitan.",
+      paragraphs: [
+        "Dihasilkan daripada resipi berharga yang diwarisi lebih 30 tahun, itik istimewa kami diperap dengan teliti selama 24 jam supaya perisanya meresap jauh ke dalam daging. Setiap itik melalui proses pengeringan kulit yang rapi sebelum dipanggang segar setiap hari sehingga kulitnya garing dan berwarna perang keemasan.",
+        "Dalam setiap gigitan, nikmati gabungan kulit yang garing, daging yang lembut dan berjus serta perisa yang kaya dan harum.",
+        "Lebih daripada sekadar itik panggang, ia membawa rasa tradisi, dedikasi dan kasih sayang — paling nikmat dikongsi bersama insan yang paling bermakna.",
+      ],
+    },
+    {
+      name: "Kari Itik Panggang",
+      headline: "Gabungan yang Tidak Disangka, Rasa yang Sukar Dilupakan.",
+      paragraphs: [
+        "Sebuah ciptaan unik dan inovatif yang menggabungkan itik panggang Cina yang asli dengan perisa kari Malaysia yang rancak.",
+        "Resipi kari buatan sendiri kami dibangunkan khas untuk melengkapkan perisa itik panggang istimewa kami yang kaya dan lazat. Setiap rempah dan bahan diimbangkan dengan teliti, lalu disudahi dengan sentuhan limau nipis yang menyegarkan.",
+        "Sejak gigitan pertama, itik panggang yang berjus dan kari yang harum membangkitkan deria rasa dan menambah selera, membuatkan anda mahu sesuap lagi.",
+        "Ciptaan tersendiri daripada ITEK ITEK — gabungan yang anda tidak sangka anda perlukan sehingga anda merasainya.",
+      ],
+    },
+    {
+      name: "Mi Beras Leper Kari Itik Panggang Istimewa",
+      headline: "Semangkuk Keselesaan dengan Kelainan yang Luar Biasa.",
+      paragraphs: [
+        "Diilhamkan oleh kari itik panggang istimewa kami, kami menggabungkan mi beras leper yang lembut dan licin, itik panggang yang berjus serta kari harum hasil resipi khas kami.",
+        "Mi beras yang lembut menyerap kepekatan kari, manakala setiap hirisan itik panggang menambah kelazatan. Disudahi dengan hiasan rangup keemasan, setiap suapan menawarkan keseimbangan perisa dan tekstur yang menyenangkan.",
+        "Biasa tetapi luar biasa, menenangkan tetapi mengujakan — inovasi lazat yang membawa perisa terbaik Cina dan Malaysia ke dalam semangkuk hidangan yang memuaskan.",
+      ],
+    },
+    {
+      name: "Nasi Lemak Itik Gulai Lemak Cili Api",
+      headline: "Resipi Daripada Nenek, Ditafsir Semula untuk Generasi Seterusnya.",
+      paragraphs: [
+        "Di sebalik hidangan istimewa ini terdapat resipi tradisional gulai lemak cili api yang berharga sejak tahun 1950-an, yang dikongsi dengan murah hati oleh seorang nenek.",
+        "Terilham oleh perisa aslinya, pengasas kami membayangkan resipi tradisional Melayu ini digandingkan dengan itik panggang Cina istimewa kami. Hasilnya ialah gabungan yang serasi di luar jangkaan, yang meraikan kekayaan warisan masakan Malaysia yang pelbagai.",
+        "Santan yang berkrim, cili api yang pedas dan itik panggang yang lazat menghasilkan letusan perisa yang menggoda. Dihidangkan bersama nasi lemak yang wangi, ikan bilis rangup, kacang tanah, telur, timun dan sambal, setiap gigitan terasa kaya, menyelerakan dan amat memuaskan.",
+        "Dua tradisi masakan, satu hidangan luar biasa — gambaran sebenar pegangan ITEK ITEK bahawa Berdua Lebih Baik daripada Seorang.",
+      ],
+    },
   ],
   reviews: { title: "Ulasan pelanggan", stars: "5 daripada 5 bintang", link: "Ulasan Google", rating: "Dinilai {score} daripada 5 di Google" },
   story: {
@@ -174,10 +242,44 @@ const zh: Dict = {
   popular: "最受欢迎",
   fullMenu: "查看完整菜单（PDF，中英对照）",
   dishes: [
-    { name: "烧鸭", desc: "我们将这道经典中式佳肴腌制过夜，再烧至外皮香脆。它始终是我们厨房的主角。" },
-    { name: "咖喱烧鸭", desc: "我们为这道烧鸭自制马来西亚风味咖喱酱，再加入青柠，香气清新开胃。" },
-    { name: "招牌咖喱烧鸭长粉", desc: "滑嫩的长粉搭配招牌咖喱和烧鸭。这是我们厨房为 Itek Itek 创作的组合。" },
-    { name: "小辣椒椰浆鸭配椰浆饭", desc: "我们以地道的 gulai lemak cili api（黄姜小辣椒椰浆汁）搭配烧鸭。酱汁浓郁下饭，让人忍不住添饭。" },
+    {
+      name: "烧鸭",
+      headline: "逾 30 年传承，每一口都恰到好处。",
+      paragraphs: [
+        "我们的招牌烧鸭源自传承逾 30 年的珍贵配方，经过 24 小时精心腌制，让味道深深渗入肉中。每只鸭都经过细致的风干处理，再每日新鲜烧制，成就金黄香脆的外皮。",
+        "每一口，都能尝到香脆外皮与鲜嫩多汁鸭肉的诱人对比，以及浓郁的香气。",
+        "它不只是一只烧鸭，更是传统、用心与爱的味道——最适合与最重要的人一起分享。",
+      ],
+    },
+    {
+      name: "咖喱烧鸭",
+      headline: "意想不到的组合，令人难忘的滋味。",
+      paragraphs: [
+        "一道少见的创新佳肴，将地道中式烧鸭与马来西亚咖喱的浓郁风味结合在一起。",
+        "我们特别研制的自家咖喱配方，用来衬托招牌烧鸭的醇厚咸香。每一种香料和食材都经过用心调配，最后以清新的青柠点缀。",
+        "从第一口开始，多汁的烧鸭与香浓的咖喱便唤醒味蕾、打开胃口，让人忍不住再来一口。",
+        "ITEK ITEK 的独特创作——尝过之后，您才知道原来少不了它。",
+      ],
+    },
+    {
+      name: "招牌咖喱烧鸭长粉",
+      headline: "一碗暖心美味，带来非凡惊喜。",
+      paragraphs: [
+        "以我们的招牌咖喱烧鸭为灵感，我们将滑嫩的长粉、多汁的烧鸭和特制香浓咖喱结合在一起。",
+        "柔软细滑的长粉吸满咖喱的浓郁滋味，每一片烧鸭都增添咸香。再撒上金黄酥脆的配料，每一口都有丰富而均衡的味道与口感。",
+        "熟悉又不平凡，暖心又带来惊喜——一道美味的创新，把中式与马来西亚风味的精华盛进一碗。",
+      ],
+    },
+    {
+      name: "小辣椒椰浆鸭配椰浆饭",
+      headline: "来自 Nenek 的食谱，为世代重新演绎。",
+      paragraphs: [
+        "这道非凡佳肴的背后，是一份可追溯至 1950 年代的传统 gulai lemak cili api（黄姜小辣椒椰浆咖喱）珍贵食谱，由一位 nenek（马来奶奶）慷慨分享给我们。",
+        "受其地道风味启发，我们的创办人构想将这道传统马来食谱与招牌中式烧鸭搭配。成果出奇地和谐，展现了马来西亚多元饮食传统的丰富内涵。",
+        "香滑的椰浆、火辣的小辣椒与咸香的烧鸭，带来令人难以抗拒的味觉冲击。配上芳香的椰浆饭、香脆江鱼仔、花生、鸡蛋、黄瓜和参巴酱，每一口都浓郁、暖心又满足。",
+        "两种饮食传统，一道非凡佳肴——真切体现了 ITEK ITEK 的信念：两个总比一个好。",
+      ],
+    },
   ],
   reviews: { title: "顾客评价", stars: "五星评价", link: "Google 评价", rating: "Google 评分 {score}（满分 5 分）" },
   story: {

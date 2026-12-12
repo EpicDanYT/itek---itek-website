@@ -31,15 +31,18 @@ export default function Home({ lang }: { lang: Lang }) {
 
       <section id="signatures" className="container-x scroll-mt-28 py-20 lg:scroll-mt-20">
         <h2 className="display text-5xl text-green sm:text-6xl">{t.signatures}</h2>
-        <ul className="mt-10 grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <ul className="mt-10 grid gap-16">
           {t.dishes.map((dish, i) => (
-            <li key={dish.name}>
-              <div className="relative aspect-square overflow-hidden rounded-3xl">
-                <Image src={signaturePhotos[i]} alt={dish.name} fill sizes="(max-width: 640px) 100vw, 25vw" className="object-cover" />
+            <li key={dish.name} className="grid items-start gap-6 md:grid-cols-2 md:gap-12">
+              <div className={`relative aspect-square overflow-hidden rounded-3xl ${i % 2 ? "md:order-2" : ""}`}>
+                <Image src={signaturePhotos[i]} alt={dish.name} fill sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />
                 {i === 0 && <span className="absolute left-3 top-3 rounded-full bg-yolk px-3 py-1 text-sm font-bold text-ink">{t.popular}</span>}
               </div>
-              <h3 className="mt-4 text-xl font-bold">{dish.name}</h3>
-              <p className="mt-1 text-ink/70">{dish.desc}</p>
+              <div>
+                <h3 className="text-2xl font-bold text-green">{dish.name}</h3>
+                <p className="mt-2 text-lg font-semibold">{dish.headline}</p>
+                {dish.paragraphs.map((p) => <p key={p} className="mt-4 leading-relaxed text-ink/75">{p}</p>)}
+              </div>
             </li>
           ))}
         </ul>
