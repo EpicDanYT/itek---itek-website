@@ -57,7 +57,7 @@ export default function Home() {
               <p className="text-lg tracking-widest text-yolk" role="img" aria-label="5 out of 5 stars">★★★★★</p>
               <blockquote className="mt-3 text-ink/80">&ldquo;{r.text}&rdquo;</blockquote>
               <p className="mt-4 font-bold text-green">{r.name}</p>
-              <p className="text-sm text-ink/60">Google review{r.note ? `, ${r.note}` : ""}</p>
+              <p className="text-sm text-ink/60">Google review</p>
             </li>
           ))}
         </ul>
