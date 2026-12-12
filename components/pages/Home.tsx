@@ -67,9 +67,10 @@ export default function Home({ lang }: { lang: Lang }) {
             <a href={site.mapsLink} className="btn-outline-green">{t.visit.directions}</a>
           </div>
         </div>
+        <Image src="/food/storefront.jpg" alt={t.visit.photo} width={699} height={634} sizes="(max-width: 768px) 100vw, 50vw" className="h-auto w-full self-start rounded-3xl" />
         <iframe
           title={t.visit.map}
-          className="aspect-[4/3] w-full rounded-3xl border-0 md:aspect-auto md:h-full md:min-h-[360px]"
+          className="aspect-[4/3] w-full rounded-3xl border-0 md:col-span-2 md:aspect-auto md:h-[360px]"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapsQuery)}&output=embed`}

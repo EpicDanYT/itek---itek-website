@@ -44,7 +44,7 @@ const en = {
       "Our vision is to build Malaysia's most trusted halal roast duck brand. We work towards it with authentic food, high standards and care for our customers, team members and partners.",
     ],
   },
-  visit: { title: "Visit us", whatsapp: "WhatsApp us", directions: "Directions", map: "Map to Itek Itek at KL Gateway Mall" },
+  visit: { title: "Visit us", photo: "Our restaurant at KL Gateway Mall", whatsapp: "WhatsApp us", directions: "Directions", map: "Map to Itek Itek at KL Gateway Mall" },
   media: {
     title: "In the media",
     read: "Read the article",
@@ -112,7 +112,7 @@ const ms: Dict = {
       "Visi kami ialah membina jenama itik panggang halal yang paling dipercayai di Malaysia. Kami berusaha mencapainya melalui makanan yang asli, standard yang tinggi serta keprihatinan terhadap pelanggan, pasukan dan rakan kongsi kami.",
     ],
   },
-  visit: { title: "Kunjungi kami", whatsapp: "WhatsApp kami", directions: "Arah perjalanan", map: "Peta ke Itek Itek di KL Gateway Mall" },
+  visit: { title: "Kunjungi kami", photo: "Restoran kami di KL Gateway Mall", whatsapp: "WhatsApp kami", directions: "Arah perjalanan", map: "Peta ke Itek Itek di KL Gateway Mall" },
   media: {
     title: "Liputan media",
     read: "Baca artikel (Bahasa Inggeris)",
@@ -178,7 +178,7 @@ const zh: Dict = {
       "我们的愿景是打造马来西亚最值得信赖的清真烧鸭品牌。我们以地道美食、高标准，以及对顾客、团队和合作伙伴的关怀来实现这一目标。",
     ],
   },
-  visit: { title: "欢迎光临", whatsapp: "WhatsApp 联系", directions: "路线导航", map: "前往 KL Gateway Mall Itek Itek 的地图" },
+  visit: { title: "欢迎光临", photo: "我们位于 KL Gateway Mall 的餐厅", whatsapp: "WhatsApp 联系", directions: "路线导航", map: "前往 KL Gateway Mall Itek Itek 的地图" },
   media: {
     title: "媒体报道",
     read: "阅读原文（英文）",
