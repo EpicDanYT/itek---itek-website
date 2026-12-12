@@ -67,6 +67,9 @@ export const promos = [
   { src: "/videos/promo-ducks-2.mp4", poster: "/videos/promo-ducks-2.jpg" },
 ];
 
+// Overall score on the Google listing. Check it now and then, and update it here.
+export const googleRating = "4.4";
+
 // Excerpts copied word for word from Itek Itek's Google reviews.
 export const reviews = [
   { name: "Ahmad Azrai Ab Halim", text: "An absolute gem of a find! Food is sedap, it's very reasonably priced, and the variety is amazing." },

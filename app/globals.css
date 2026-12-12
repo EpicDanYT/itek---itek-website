@@ -25,3 +25,17 @@
 
 /* dotted leader between item name and price on the menu */
 .leader { @apply flex-1 mx-3 border-b-2 border-dotted border-ink/25 translate-y-[-0.35em]; }
+
+/* Drifting row of customer reviews. */
+.marquee { overflow: hidden; padding: 0.75rem 0; }
+.marquee-track { display: flex; width: max-content; animation: marquee 45s linear infinite; }
+.marquee:hover .marquee-track, .marquee:active .marquee-track { animation-play-state: paused; }
+@keyframes marquee { to { transform: translateX(-50%); } }
+/* Keyboard users and visitors who turn motion off get a row they can scroll themselves. */
+.marquee:has(:focus-visible) { overflow-x: auto; }
+.marquee:has(:focus-visible) .marquee-track { animation: none; }
+.marquee:has(:focus-visible) .marquee-copy { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .marquee { overflow-x: auto; }
+  .marquee-copy { display: none; }
+}

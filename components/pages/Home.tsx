@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { site, signaturePhotos } from "@/content/site";
+import { site, signaturePhotos, googleRating } from "@/content/site";
 import { dict, href, type Lang } from "@/content/i18n";
 import Hours from "@/components/Hours";
 import HalalBadge from "@/components/HalalBadge";
@@ -16,6 +16,10 @@ export default function Home({ lang }: { lang: Lang }) {
             <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">{t.hero.title}</h1>
             <p className="lead mt-6 max-w-lg text-white/85">{t.hero.body}</p>
             <a href={order} className="btn-yolk mt-8">{t.nav.order}</a>
+            <a href={site.mapsLink} target="_blank" rel="noopener noreferrer" className="mt-5 flex w-fit items-center gap-2 text-sm font-semibold text-white/90 underline-offset-4 hover:underline">
+              <span aria-hidden="true" className="text-base text-yolk">★</span>
+              {t.reviews.rating.replace("{score}", googleRating)}
+            </a>
           </div>
           <div className="relative aspect-square overflow-hidden rounded-3xl">
             <Image src="/food/roast-duck-charcoal.jpg" alt={t.hero.photo} fill priority sizes="(max-width: 768px) 100vw, 50vw" className="object-cover" />

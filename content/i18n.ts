@@ -33,7 +33,7 @@ const en = {
     { name: "Signature Curry Roast Duck Flat Rice Noodle", desc: "We serve silky flat rice noodles with our signature curry and roast duck. Our kitchen created this pairing for Itek Itek." },
     { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "We pair our roast duck with an authentic gulai lemak cili api sauce. Its rich, savoury flavour goes well with extra rice." },
   ],
-  reviews: { title: "What our guests say", stars: "5 out of 5 stars", link: "Read on Google" },
+  reviews: { title: "Customer reviews", stars: "5 out of 5 stars", link: "Google review", rating: "Rated {score} out of 5 on Google" },
   story: {
     title: "Our story",
     paragraphs: [
@@ -98,7 +98,7 @@ const ms: Dict = {
     { name: "Mi Beras Leper Kari Itik Panggang Istimewa", desc: "Kami menghidangkan mi beras leper yang lembut bersama kari istimewa dan itik panggang. Dapur kami mencipta gandingan ini khas untuk Itek Itek." },
     { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "Kami menggandingkan itik panggang dengan kuah gulai lemak cili api yang asli. Rasanya yang pekat dan berlemak membuat anda mahu tambah nasi." },
   ],
-  reviews: { title: "Kata pelanggan kami", stars: "5 daripada 5 bintang", link: "Baca di Google" },
+  reviews: { title: "Ulasan pelanggan", stars: "5 daripada 5 bintang", link: "Ulasan Google", rating: "Dinilai {score} daripada 5 di Google" },
   story: {
     title: "Kisah kami",
     paragraphs: [
@@ -161,7 +161,7 @@ const zh: Dict = {
     { name: "招牌咖喱烧鸭河粉", desc: "滑嫩的河粉搭配招牌咖喱和烧鸭。这是我们厨房为 Itek Itek 创作的组合。" },
     { name: "小辣椒椰浆鸭配椰浆饭", desc: "我们以地道的 gulai lemak cili api（黄姜小辣椒椰浆汁）搭配烧鸭。酱汁浓郁下饭，让人忍不住添饭。" },
   ],
-  reviews: { title: "顾客评价", stars: "五星评价", link: "在 Google 查看" },
+  reviews: { title: "顾客评价", stars: "五星评价", link: "Google 评价", rating: "Google 评分 {score}（满分 5 分）" },
   story: {
     title: "品牌故事",
     paragraphs: [
