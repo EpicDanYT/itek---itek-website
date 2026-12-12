@@ -4,7 +4,7 @@ Static Next.js site. No database, no CMS: content lives in one file.
 
 ## Edit content
 - `content/site.ts` — name, phone, WhatsApp, address, opening hours, social links
-- `content/site.ts` also lists the signature dishes and videos
+- `content/site.ts` also lists the dish photos, videos and reviews; dish names and descriptions are in `content/i18n.ts`
 - Photos: drop files into `public/food/`
 
 ## Run locally
