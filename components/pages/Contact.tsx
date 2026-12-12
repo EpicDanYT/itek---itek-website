@@ -1,4 +1,5 @@
 import { site } from "@/content/site";
+import Socials from "@/components/Socials";
 import { dict, type Lang } from "@/content/i18n";
 import Hours from "@/components/Hours";
 
@@ -27,10 +28,7 @@ export default function Contact({ lang }: { lang: Lang }) {
           </address>
           <a href={`tel:${site.phoneE164}`} className="mt-4 block font-semibold text-green">{site.phoneDisplay}</a>
           <Hours lang={lang} className="mt-6" />
-          <div className="mt-6 flex gap-4 text-base font-semibold text-green">
-            <a href={site.social.instagram} className="underline underline-offset-4">Instagram</a>
-            <a href={site.social.facebook} className="underline underline-offset-4">Facebook</a>
-          </div>
+          <Socials className="mt-6 text-green" />
           <a href={site.mapsLink} className="btn-outline-green mt-8">{v.directions}</a>
         </div>
         <iframe

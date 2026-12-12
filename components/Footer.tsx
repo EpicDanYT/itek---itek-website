@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { site } from "@/content/site";
+import Socials from "@/components/Socials";
 import Hours from "./Hours";
 import HalalBadge from "./HalalBadge";
 import { dict, type Lang } from "@/content/i18n";
@@ -13,10 +14,7 @@ export default function Footer({ lang }: { lang: Lang }) {
           <Image src="/brand/logo-horizontal-white.png" alt="Itek Itek" width={180} height={62} className="h-14 w-auto" />
           <p className="mt-4 max-w-xs text-white/75">{t.blurb}</p>
           <HalalBadge lang={lang} className="mt-5" />
-          <div className="mt-5 flex gap-4 text-sm font-semibold">
-            <a href={site.social.instagram} className="underline-offset-4 hover:underline">Instagram</a>
-            <a href={site.social.facebook} className="underline-offset-4 hover:underline">Facebook</a>
-          </div>
+          <Socials className="mt-5" />
         </div>
         <div>
           <h2 className="display text-2xl text-yolk">{t.find}</h2>
