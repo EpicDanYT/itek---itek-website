@@ -21,10 +21,10 @@ export default function Home() {
               Halal roast duck,<br />for everyone.
             </h1>
             <p className="lead mt-6 max-w-lg text-white/85">
-              Crackling skin, tender meat, roasted fresh through the day. Find us on the lower ground floor of KL Gateway Mall.
+              Crispy skin, juicy meat, roasted fresh through the day from a 1983 recipe.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
-              <Link href="/takeaway/" className="btn-yolk">Order takeaway</Link>
+              <a href={site.orderUrl} className="btn-yolk">Order online</a>
               <Link href="/menu/" className="btn-outline-white">See the menu</Link>
             </div>
             <p className="mt-6 text-sm text-white/70">{openLine} · <a href={site.mapsLink} className="underline underline-offset-4 hover:text-yolk">Get directions</a></p>
@@ -34,13 +34,6 @@ export default function Home() {
               <Image src={food.hero} alt="Whole roast duck at Itek Itek" fill priority sizes="(max-width: 768px) 100vw, 45vw" className="object-cover" />
             </div>
           </div>
-          <Image
-            src={mascot.highFive}
-            alt=""
-            width={700}
-            height={461}
-            className="pointer-events-none absolute bottom-6 left-6 hidden h-16 w-auto sm:h-20 lg:block"
-          />
         </div>
       </section>
 
@@ -54,9 +47,9 @@ export default function Home() {
           {signatures.map((sig) => {
             const photo = {
               "Roasted Duck": food.teochewDuckWhole,
-              "Itek Roasted Duck Curry": food.curryDuckBowl,
-              "Itek Signature Curry Chee Cheong Fun": food.curryCcf,
-              "Nasi Lemak Gulai Itik": food.gulaiItikRice,
+              "Roasted Duck Curry": food.curryDuckBowl,
+              "Signature Curry Chee Cheong Fun": food.curryCcf,
+              "Nasi Lemak Itik Gulai Lemak Cili Api": food.gulaiItikRice,
             }[sig.name];
             return (
               <li key={sig.name}>
@@ -84,10 +77,11 @@ export default function Home() {
           <h2 className="display mt-2 text-5xl sm:text-6xl">Everything worth ordering.</h2>
           <div className="mt-10 grid gap-4 sm:grid-cols-2">
             <div className="relative aspect-[4/5] overflow-hidden rounded-3xl sm:row-span-2 sm:aspect-auto">
-              <Image src={food.curryDuckPour} alt="Itek roasted duck curry" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
-              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-6">
-                <p className="text-xl font-bold">Itek Roasted Duck Curry</p>
-                <p className="text-white/80">from RM28</p>
+              <Image src={food.hero} alt="Whole roast duck" fill sizes="(max-width: 640px) 100vw, 50vw" className="object-cover" />
+              <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/90 via-black/60 to-transparent p-6 pt-24">
+                <p className="text-sm font-bold uppercase tracking-widest text-yolk">Most talked about</p>
+                <p className="text-2xl font-bold">Roasted Duck</p>
+                <p className="text-white/80">from RM24</p>
               </div>
             </div>
             <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
@@ -107,12 +101,12 @@ export default function Home() {
           </div>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/menu/" className="btn-yolk">See the full menu</Link>
-            <Link href="/takeaway/" className="btn-outline-white">Order takeaway</Link>
+            <a href={site.orderUrl} className="btn-outline-white">Order online</a>
           </div>
         </div>
       </section>
 
-      {/* Muhibbah band */}
+      {/* Brand story band */}
       <section className="overflow-x-clip bg-yolk">
         <div className="container-x relative grid gap-10 py-20 md:grid-cols-2 md:items-center">
           <div className="relative aspect-[4/3] overflow-hidden rounded-3xl">
@@ -126,9 +120,9 @@ export default function Home() {
               height={465}
               className="pointer-events-none absolute -bottom-4 right-0 hidden h-20 w-auto sm:-bottom-10 sm:h-24 lg:block"
             />
-            <h2 className="display text-5xl text-green-deep sm:text-6xl">Chinese roast duck, made so every Malaysian can eat it</h2>
+            <h2 className="display text-5xl text-green-deep sm:text-6xl">Two ducks. One table. Many stories.</h2>
             <p className="mt-6 text-lg leading-relaxed text-ink/80">
-              Roast duck is a dish many Malaysians grew up around but few could actually eat. Itek Itek runs a fully halal kitchen at KL Gateway Mall, where the noodles, the seasoning and every supplier are halal-certified. The recipe did not change. Who gets to eat it did.
+              Don't journey alone. Don't celebrate alone. And definitely don't makan alone. Share a duck, share a table, share a moment, because two are better than one.
             </p>
             <Link href="/about/" className="btn-green mt-8">Read our story</Link>
           </div>

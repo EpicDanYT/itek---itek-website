@@ -42,9 +42,9 @@ export default function MenuPage() {
       <section className="bg-green text-white">
         <div className="container-x py-14 sm:py-20">
           <h1 className="display text-6xl sm:text-8xl">Menu</h1>
-          <p className="lead mt-4 max-w-xl text-white/85">Prices in RM. <Rec /> marks the chef's picks. Whole ducks and chickens take about 15 minutes; call ahead and we'll have it ready.</p>
+          <p className="lead mt-4 max-w-xl text-white/85">Prices in RM. Whole ducks and chickens take about 15 minutes; call ahead and we'll have it ready.</p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/takeaway/" className="btn-yolk">Order takeaway</Link>
+            <a href={site.orderUrl} className="btn-yolk">Order online</a>
             <a href={`https://wa.me/${site.whatsapp}`} className="btn-outline-white">WhatsApp</a>
             <a href={site.menuPdf} download className="btn-outline-white">Download menu PDF</a>
           </div>

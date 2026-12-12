@@ -6,7 +6,7 @@ import { site } from "@/content/site";
 
 const links = [
   { href: "/menu/", label: "Menu" },
-  { href: "/takeaway/", label: "Takeaway" },
+  { href: site.orderUrl, label: "Order online" },
   { href: "/book/", label: "Book" },
   { href: "/about/", label: "Our story" },
   { href: "/feedback/", label: "Feedback" },

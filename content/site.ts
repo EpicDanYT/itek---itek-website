@@ -16,7 +16,7 @@ export const site = {
   whatsapp: "60126987717", // digits only, no +
 
   address: {
-    unit: "LG1.S11, KL Gateway Mall",
+    unit: "LG1.11, KL Gateway Mall",
     street: "Jalan Kerinchi, Kampung Kerinchi",
     city: "59200 Kuala Lumpur",
     region: "Wilayah Persekutuan Kuala Lumpur",
@@ -44,6 +44,9 @@ export const site = {
 
   // Set once you have a domain, e.g. "https://itekitek.com"
   url: "",
+
+  // Online ordering (Oddle)
+  orderUrl: "https://itekitek.oddle.me/en_MY",
 
   // Downloadable PDF menu
   menuPdf: "/menu/itek-itek-menu.pdf",

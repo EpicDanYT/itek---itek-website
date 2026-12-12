@@ -36,7 +36,7 @@ export const menu: MenuSection[] = [
     blurb: "The reason we exist. Roasted to order, halal-certified.",
     items: [
       { name: "Roasted Duck", sizes: cut("88", "46", "24", "26"), rec: true },
-      { name: "Itek Roasted Duck Curry", sizes: cut("96", "58", "28", "32"), rec: true },
+      { name: "Roasted Duck Curry", sizes: cut("96", "58", "28", "32"), rec: true },
       {
         name: "Gulai Roasted Duck",
         sizes: [
@@ -81,7 +81,7 @@ export const menu: MenuSection[] = [
       { name: "BBQ Chicken Wanton Mee", note: "Dry", price: 15.8, rec: true },
       { name: "Roasted Chicken Wanton Mee", note: "Dry", price: 16.5 },
       { name: "Hainan Kampung Chicken Wanton Mee", note: "Dry", price: 16.5 },
-      { name: "Itek Signature Curry Chee Cheong Fun", price: 18.8, rec: true },
+      { name: "Signature Curry Chee Cheong Fun", price: 18.8, rec: true },
     ],
   },
   {
@@ -115,7 +115,7 @@ export const menu: MenuSection[] = [
       },
       {
         name: "Set Bestie",
-        note: "Roasted duck rice + Itek signature curry chee cheong fun. Free sago gula melaka pudding.",
+        note: "Roasted duck rice + signature curry chee cheong fun. Free sago gula melaka pudding.",
         price: 36.6,
         rec: true,
       },
@@ -164,7 +164,7 @@ export const menu: MenuSection[] = [
       { name: "Hainan Kaya Butter Bread", price: 3.8, rec: true },
       { name: "Nasi Lemak Panas", price: 5.5, rec: true },
       { name: "Nasi Lemak Chicken Chop", price: 9.5, rec: true },
-      { name: "Nasi Lemak Gulai Itik", price: 16.5 },
+      { name: "Nasi Lemak Itik Gulai Lemak Cili Api", price: 16.5 },
       { name: "Chee Cheong Fun Roast Duck", price: 6.8 },
       { name: "Chee Cheong Fun BBQ Chicken", price: 6 },
       { name: "Chee Cheong Fun Prawn", price: 8, rec: true },
@@ -236,7 +236,7 @@ export const menu: MenuSection[] = [
 
 export const signatures = [
   { name: "Roasted Duck", desc: "Marinated overnight, roasted till the skin crackles. The dish Itek Itek is built on.", price: "from RM24" },
-  { name: "Itek Roasted Duck Curry", desc: "Our roast duck finished in a thick, fragrant curry. Only here.", price: "from RM28" },
-  { name: "Itek Signature Curry Chee Cheong Fun", desc: "Silky rice rolls under curry, topped with roast duck. A KL fusion original.", price: "RM18.80" },
-  { name: "Nasi Lemak Gulai Itik", desc: "Coconut rice with slow-cooked duck gulai. Breakfast, done properly.", price: "RM16.50" },
+  { name: "Roasted Duck Curry", desc: "Our roast duck finished in a thick, fragrant curry. Only here.", price: "from RM28" },
+  { name: "Signature Curry Chee Cheong Fun", desc: "Silky rice rolls under curry, topped with roast duck. A KL fusion original.", price: "RM18.80" },
+  { name: "Nasi Lemak Itik Gulai Lemak Cili Api", desc: "Authentic gulai lemak cili api with Roast Duck is a perfect combination.", price: "RM16.50" },
 ];
