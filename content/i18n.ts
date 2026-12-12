@@ -38,7 +38,7 @@ const en = {
       paragraphs: [
         "Crafted from a treasured recipe passed down for over 30 years, our signature duck is carefully marinated for 24 hours, allowing the flavours to penetrate deep into the meat. Each duck undergoes a meticulous skin-drying process before being freshly roasted daily to achieve its beautiful golden-brown, crispy skin.",
         "With every bite, discover the irresistible contrast of crispy skin, tender juicy meat and rich, aromatic flavours.",
-        "More than just a roast duck, it is a taste of tradition, dedication and love — best enjoyed together with the people who matter most",
+        "More than just a roast duck, it is a taste of tradition, dedication and love — best enjoyed together with the people who matter most.",
       ],
     },
     {
