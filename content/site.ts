@@ -43,7 +43,9 @@ export const site = {
   orderUrl: "https://itekitek.oddle.me/en_MY",
 } as const;
 
-export const halalNumber = "MS 1500 2 083-10/2026";
+// Taken from the JAKIM certificate. Replace both when it is renewed (valid until 15 December 2028).
+export const halalNumber = "JAKIM.700-2/3/2 083-10/2026";
+export const halalCertificate = "/halal/itek-itek-halal-certificate.jpg";
 
 export const menuPdf = "/menu/itek-itek-menu.pdf";
 
