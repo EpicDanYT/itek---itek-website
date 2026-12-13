@@ -81,7 +81,8 @@ export default function Home({ lang }: { lang: Lang }) {
           <div className="text-lg leading-relaxed text-white/90 [&_p]:mt-5">
             <h2 className="display text-5xl sm:text-6xl">{t.story.title}</h2>
             <div className="mt-4 h-1.5 w-20 rounded-full bg-yolk" />
-            {t.story.paragraphs.map((p) => <p key={p}>{p}</p>)}
+            {/* Text between asterisks is shown in bold. */}
+            {t.story.paragraphs.map((p) => <p key={p} className="whitespace-pre-line">{p.split("*").map((part, i) => (i % 2 ? <strong key={i} className="text-yolk">{part}</strong> : part))}</p>)}
           </div>
           <Image src="/food/interior.jpg" alt={t.story.photo} width={1280} height={960} sizes="(max-width: 768px) 100vw, 50vw" className="h-auto w-full rounded-3xl" />
         </div>
