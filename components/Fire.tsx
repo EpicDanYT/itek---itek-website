@@ -1,117 +1,27 @@
 "use client";
-import Image from "next/image";
 import { useEffect, useRef } from "react";
 
-// Animation over the hero photo: flickering coals, low flames and rising sparks.
+// Animation over the hero photo: a few sparks rising from the charcoal.
 // All coordinates are fractions of the square photo (public/food/roast-duck-charcoal.jpg).
 
-// Outline of the duck. Flames are clipped to everything outside it, so they burn behind the bird.
-const duck = [[40,405],[150,330],[300,225],[480,160],[590,30],[750,130],[740,235],[570,285],[545,400],[545,485],[500,488],[478,425],[420,450],[340,500],[285,580],[230,612],[195,590],[255,510],[150,535],[135,470],[55,425]].map(([x, y]) => [x / 786, y / 789]);
-
-// Where flames rise: [x, y of the base, width, height]. The last five sit along the back of the coal bed.
+// Where sparks start: [x, y] on the coal bed.
 const vents = [
-  [0.41, 0.85, 0.042, 0.13], [0.5, 0.83, 0.035, 0.1], [0.58, 0.74, 0.042, 0.15], [0.65, 0.76, 0.035, 0.11],
-  [0.71, 0.68, 0.035, 0.14], [0.87, 0.79, 0.03, 0.09], [0.15, 0.73, 0.03, 0.09], [0.34, 0.8, 0.035, 0.11],
-  [0.26, 0.93, 0.03, 0.07], [0.6, 0.91, 0.03, 0.07],
-  [0.09, 0.67, 0.045, 0.17], [0.18, 0.63, 0.035, 0.13], [0.76, 0.58, 0.045, 0.21], [0.85, 0.66, 0.045, 0.17], [0.55, 0.64, 0.04, 0.2], [0.68, 0.61, 0.04, 0.23],
+  [0.41, 0.85], [0.5, 0.83], [0.58, 0.74], [0.65, 0.76],
+  [0.71, 0.68], [0.87, 0.79], [0.15, 0.73], [0.34, 0.8],
+  [0.26, 0.93], [0.6, 0.91],
+  [0.09, 0.67], [0.18, 0.63], [0.76, 0.58], [0.85, 0.66], [0.55, 0.64], [0.68, 0.61],
 ];
-
-// Flames: tapered shapes above each vent, torn into tongues by noise that scrolls upwards.
-const flameShader = `
-precision mediump float;
-uniform float time, size;
-uniform vec4 vents[${vents.length}];
-float hash(vec2 p) { return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
-float noise(vec2 p) {
-  vec2 i = floor(p), f = fract(p);
-  f = f * f * (3.0 - 2.0 * f);
-  return mix(mix(hash(i), hash(i + vec2(1, 0)), f.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), f.x), f.y);
-}
-float fbm(vec2 p) { return 0.55 * noise(p) + 0.3 * noise(p * 2.1) + 0.15 * noise(p * 4.3); }
-void main() {
-  vec2 uv = vec2(gl_FragCoord.x, size - gl_FragCoord.y) / size;
-  float sway = fbm(vec2(uv.x * 14.0, uv.y * 10.0 + time * 2.6)) - 0.5;
-  float tear = fbm(vec2(uv.x * 38.0, uv.y * 14.0 + time * 5.0));
-  float heat = 0.0;
-  for (int i = 0; i < ${vents.length}; i++) {
-    vec4 v = vents[i];
-    float surge = 0.75 + 0.25 * sin(time * (2.3 + float(i) * 0.37) + float(i) * 2.0);
-    float h = (v.y - uv.y) / (v.w * surge);
-    if (h < -0.15 || h > 1.3) continue;
-    float up = clamp(h, 0.0, 1.0);
-    float dx = (uv.x - v.x + sway * 0.09 * up) / (v.z * (1.0 - 0.75 * up));
-    float body = exp(-dx * dx * 1.6) * smoothstep(-0.15, 0.12, h);
-    float flame = body * (1.15 - h) + (tear - 0.55) * 1.9 * body;
-    heat = max(heat, flame);
-  }
-  float alpha = smoothstep(0.12, 0.8, heat);
-  vec3 colour = mix(vec3(0.85, 0.16, 0.0), vec3(1.0, 0.55, 0.05), smoothstep(0.25, 0.65, heat));
-  colour = mix(colour, vec3(1.0, 0.9, 0.55), smoothstep(0.7, 1.05, heat));
-  gl_FragColor = vec4(colour * alpha * 0.85, alpha * 0.85);
-}`;
-
-function startFlames(canvas: HTMLCanvasElement) {
-  const gl = canvas.getContext("webgl");
-  if (!gl) return null;
-  const program = gl.createProgram()!;
-  const add = (type: number, source: string) => {
-    const shader = gl.createShader(type)!;
-    gl.shaderSource(shader, source);
-    gl.compileShader(shader);
-    gl.attachShader(program, shader);
-  };
-  add(gl.VERTEX_SHADER, "attribute vec2 p; void main() { gl_Position = vec4(p, 0.0, 1.0); }");
-  add(gl.FRAGMENT_SHADER, flameShader);
-  gl.linkProgram(program);
-  if (!gl.getProgramParameter(program, gl.LINK_STATUS)) return null;
-  gl.useProgram(program);
-  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer());
-  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
-  const position = gl.getAttribLocation(program, "p");
-  gl.enableVertexAttribArray(position);
-  gl.vertexAttribPointer(position, 2, gl.FLOAT, false, 0, 0);
-  gl.uniform4fv(gl.getUniformLocation(program, "vents"), vents.flat());
-  const time = gl.getUniformLocation(program, "time");
-  const size = gl.getUniformLocation(program, "size");
-  return (seconds: number) => {
-    // Flames are soft, so one canvas pixel per screen point is enough and easy on phones.
-    const width = canvas.clientWidth;
-    if (canvas.width !== width) { canvas.width = canvas.height = width; gl.viewport(0, 0, width, width); }
-    gl.uniform1f(time, seconds % 600);
-    gl.uniform1f(size, width);
-    gl.drawArrays(gl.TRIANGLES, 0, 3);
-  };
-}
-
-// The area outside the duck, so flames burn behind the bird.
-const behindDuck = `polygon(evenodd, 0 0, 100% 0, 100% 100%, 0 100%, 0 0, ${[...duck, duck[0]].map(([x, y]) => `${(x * 100).toFixed(2)}% ${(y * 100).toFixed(2)}%`).join(", ")}, 0 0)`;
 
 type Particle = { x: number; y: number; vx: number; vy: number; age: number; life: number; size: number; seed: number };
 
 export default function Fire() {
   const ref = useRef<HTMLCanvasElement>(null);
-  const flameRef = useRef<HTMLCanvasElement>(null);
 
   useEffect(() => {
     const canvas = ref.current;
     const ctx = canvas?.getContext("2d");
     if (!canvas || !ctx || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
-    // Soft round dots, drawn once and reused.
-    const dot = (inner: string, outer: string) => {
-      const c = document.createElement("canvas");
-      c.width = c.height = 64;
-      const g = c.getContext("2d")!;
-      const fill = g.createRadialGradient(32, 32, 0, 32, 32, 32);
-      fill.addColorStop(0, inner);
-      fill.addColorStop(1, outer);
-      g.fillStyle = fill;
-      g.fillRect(0, 0, 64, 64);
-      return c;
-    };
-    const flames = startFlames(flameRef.current!);
-    const hot = dot("rgba(255,214,120,0.9)", "rgba(255,150,30,0)");
-    
     let size = 0;
     const resize = () => {
       size = canvas.clientWidth;
@@ -124,38 +34,54 @@ export default function Fire() {
     const sparks: Particle[] = [];
     let frame = 0;
     let last = 0;
+    let due = 0;
 
     const draw = (now: number) => {
       frame = requestAnimationFrame(draw);
-      const dt = Math.min((now - last) / 1000, 0.05);
+      const dt = Math.max(0, Math.min((now - last) / 1000, 0.05));
       last = now;
       const t = now / 1000;
 
-      flames?.(t);
-      if (Math.random() < dt * 14) {
+      // Only a few sparks at a time, released at uneven intervals.
+      due -= dt;
+      if (due <= 0) {
+        due = 0.05 + Math.random() * 0.2;
         const [x, y] = vents[Math.floor(Math.random() * vents.length)];
-        sparks.push({ x, y, vx: (Math.random() - 0.5) * 0.08, vy: -0.12 - Math.random() * 0.22, age: 0, life: 1.2 + Math.random() * 1.8, size: 0.006 + Math.random() * 0.007, seed: Math.random() * 6 });
+        sparks.push({ x, y, vx: (Math.random() - 0.5) * 0.14, vy: -0.2 - Math.random() * 0.25, age: 0, life: 0.9 + Math.random() * 1.6, size: 1.8 + Math.random() * 1.4, seed: Math.random() * 6 });
       }
 
       ctx.clearRect(0, 0, size, size);
       ctx.globalCompositeOperation = "lighter";
+      ctx.lineCap = "round";
 
-      const paint = (list: Particle[], shape: (p: Particle, k: number) => void) => {
-        for (let i = list.length - 1; i >= 0; i--) {
-          const p = list[i];
-          p.age += dt;
-          if (p.age >= p.life) { list.splice(i, 1); continue; }
-          p.x += (p.vx + Math.sin(t * 6 + p.seed) * 0.025) * dt;
-          p.y += p.vy * dt;
-          shape(p, p.age / p.life);
-        }
-      };
+      for (let i = sparks.length - 1; i >= 0; i--) {
+        const p = sparks[i];
+        p.age += dt;
+        if (p.age >= p.life) { sparks.splice(i, 1); continue; }
+        // Hot air pushes each spark around while it slows down.
+        p.vx += (Math.sin(t * 5 + p.seed * 3) * 0.22 + Math.sin(t * 11 + p.seed) * 0.12) * dt;
+        p.vy *= 1 - 0.35 * dt;
+        p.x += p.vx * dt;
+        p.y += p.vy * dt;
 
-      paint(sparks, (p, k) => {
-        const w = p.size * (1 - k * 0.5) * size * 2;
-        ctx.globalAlpha = (1 - k) * (0.6 + 0.4 * Math.sin(t * 20 + p.seed * 5));
-        ctx.drawImage(hot, p.x * size - w / 2, p.y * size - w / 2, w, w);
-      });
+        // A short streak along the direction of travel, cooling from yellow to red.
+        const k = p.age / p.life;
+        const x = p.x * size, y = p.y * size;
+        const tailX = x - p.vx * size * 0.1, tailY = y - p.vy * size * 0.1;
+        const colour = `255, ${Math.round(210 - 150 * k)}, ${Math.round(120 - 110 * k)}`;
+        const trail = ctx.createLinearGradient(x, y, tailX, tailY);
+        trail.addColorStop(0, `rgba(${colour}, 1)`);
+        trail.addColorStop(1, `rgba(${colour}, 0)`);
+        ctx.globalAlpha = Math.min(1, p.age * 8) * Math.min(1, (1 - k) * 1.8) * (0.75 + 0.25 * Math.sin(t * 28 + p.seed * 9));
+        ctx.strokeStyle = trail;
+        ctx.lineWidth = p.size * (1 - 0.4 * k) * Math.max(size / 400, 1);
+        ctx.shadowColor = "rgba(255, 110, 20, 0.9)";
+        ctx.shadowBlur = 9;
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineTo(tailX, tailY);
+        ctx.stroke();
+      }
     };
 
     // Run only while the photo is on screen.
@@ -168,13 +94,5 @@ export default function Fire() {
     return () => { cancelAnimationFrame(frame); seen.disconnect(); window.removeEventListener("resize", resize); };
   }, []);
 
-  return (
-    <div aria-hidden="true" className="pointer-events-none absolute inset-0">
-      {[1, 2, 3].map((n) => (
-        <Image key={n} src={`/food/glow-${n}.webp`} alt="" fill sizes="(max-width: 768px) 100vw, 50vw" className={`glow glow-${n} object-cover`} />
-      ))}
-      <canvas ref={flameRef} className="absolute inset-0 h-full w-full mix-blend-screen" style={{ clipPath: behindDuck }} />
-      <canvas ref={ref} className="absolute inset-0 h-full w-full mix-blend-screen" />
-    </div>
-  );
+  return <canvas ref={ref} aria-hidden="true" className="pointer-events-none absolute inset-0 h-full w-full mix-blend-screen" />;
 }
