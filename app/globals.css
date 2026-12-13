@@ -40,6 +40,20 @@
   .marquee-copy { display: none; }
 }
 
+/* Coals flickering in the hero photo. Hidden at rest, so they disappear when motion is turned off. */
+.glow { opacity: 0; mix-blend-mode: screen; animation: glow linear infinite; }
+.glow-1 { animation-duration: 2.3s; }
+.glow-2 { animation-duration: 3.1s; animation-delay: -1.2s; }
+.glow-3 { animation-duration: 1.7s; animation-delay: -0.6s; }
+@keyframes glow {
+  0%, 100% { opacity: 0.15; }
+  18% { opacity: 0.8; }
+  31% { opacity: 0.35; }
+  47% { opacity: 0.95; }
+  66% { opacity: 0.25; }
+  82% { opacity: 0.6; }
+}
+
 /* Draws the eye to the menu, bento menu and article buttons. Stops while the visitor is on the button. */
 .btn-attn { animation: attn-ring 2s ease-out infinite; }
 .btn-attn:hover, .btn-attn:focus-visible { animation: none; }
