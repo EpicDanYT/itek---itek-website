@@ -1,9 +1,10 @@
-import { siFacebook, siInstagram } from "simple-icons";
+import { siFacebook, siInstagram, siTiktok } from "simple-icons";
 import { site } from "@/content/site";
 
 const links = [
   { icon: siInstagram, url: site.social.instagram },
   { icon: siFacebook, url: site.social.facebook },
+  { icon: siTiktok, url: site.social.tiktok },
 ];
 
 export default function Socials({ className = "" }: { className?: string }) {

@@ -49,7 +49,7 @@ const jsonLd = {
     opens: to24(h.open),
     closes: to24(h.close),
   })),
-  sameAs: [site.social.instagram, site.social.facebook],
+  sameAs: [site.social.instagram, site.social.facebook, site.social.tiktok],
 };
 
 export default function Document({ lang, children }: { lang: Lang; children: React.ReactNode }) {

@@ -38,6 +38,7 @@ export const site = {
   social: {
     instagram: "https://www.instagram.com/itekitek_/",
     facebook: "https://www.facebook.com/itekduck",
+    tiktok: "https://www.tiktok.com/@itek.itik",
   },
 
   // Online ordering (Oddle)
